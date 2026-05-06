@@ -1,0 +1,1201 @@
+{
+  "reportYear": 2026,
+  "source": "Stanford AI Index Report 2026",
+  "sourceUrl": "https://aiindex.stanford.edu/report/",
+  "extractedAt": "2026-05-06",
+  "topTakeaways": [
+    {
+      "id": "tt-01",
+      "headline": "AI capability is not plateauing — it's accelerating",
+      "stat": "SWE-bench Verified performance rose from 60% to ~100% of human baseline in one year",
+      "detail": "Industry produced over 90% of notable frontier models in 2025, and several models now meet or exceed human baselines on PhD-level science questions, multimodal reasoning, and competition mathematics. On SWE-bench Verified, coding performance rose from 60% to near 100% of meeting the human baseline in a single year.",
+      "pearsonAngle": "The tools Pearson's learners and instructors use are being disrupted from below at an unprecedented rate. A student using a free AI tool today may be outperforming the adaptive tutoring products Pearson sells. This is not a 3-year horizon — it is happening now."
+    },
+    {
+      "id": "tt-02",
+      "headline": "The US-China AI performance gap has effectively closed",
+      "stat": "As of March 2026, Anthropic's top model leads China's best by just 2.7%",
+      "detail": "US and Chinese models have traded the lead multiple times since early 2025. In February 2025, DeepSeek-R1 briefly matched the top US model. The US still produces more top-tier models and higher-impact patents, while China leads in publication volume, citations, patent output, and industrial robot installations.",
+      "pearsonAngle": "Pearson's AI product strategy can no longer assume US-origin models are superior. Chinese-developed models may offer competitive or superior performance at lower cost, especially for markets in Asia-Pacific where Pearson has significant operations."
+    },
+    {
+      "id": "tt-03",
+      "headline": "Global corporate AI investment more than doubled in 2025",
+      "stat": "US private AI investment reached $285.9 billion — 23x China's $12.4 billion",
+      "detail": "Private investment grew 127.5% and now accounts for 60% of total AI investment. Generative AI led the surge, growing more than 200% and capturing nearly half of all private AI funding. Newly funded AI companies rose 71%, and billion-dollar funding events nearly doubled.",
+      "pearsonAngle": "Pearson's edtech competitors are being funded at unprecedented rates. AI-native startups in tutoring, assessment, and content generation are receiving capital that rivals established publisher budgets. Pearson must act with startup speed while leveraging institutional assets."
+    },
+    {
+      "id": "tt-04",
+      "headline": "4 in 5 university students now use generative AI for schoolwork",
+      "stat": "Over 80% of US high school and college students use AI for school tasks; only 6% of teachers say AI policies are clear",
+      "detail": "Four out of five US high school and college students now use AI for schoolwork, but school policies have not kept pace. Only half of middle and high schools have AI policies in place, and just 6% of teachers say those policies are clear. Students most commonly use generative AI for research, essay editing, and brainstorming.",
+      "pearsonAngle": "Pearson's assessment products face an existential policy vacuum. When 80% of students are using AI and only 6% of teachers have clear guidance, every assignment and test Pearson designs is being completed in a fundamentally different way than intended. Assessment validity is at stake."
+    },
+    {
+      "id": "tt-05",
+      "headline": "Generative AI reached 53% adoption in just 3 years — faster than the PC or internet",
+      "stat": "US consumer surplus from generative AI reached $172 billion annually by early 2026, up 54% from $112B in 2025",
+      "detail": "Generative AI reached 53% population adoption within three years, faster than the PC or the internet. The median value per user tripled between 2025 and 2026. Most tools remain free or close to it. The US ranks 24th globally in AI adoption at 28.3%, despite leading in investment.",
+      "pearsonAngle": "Learners are deriving $172 billion in annual consumer surplus from free AI tools. This directly competes with paid Pearson products. The question for Pearson is: what is the paid value proposition when the free alternative is already this capable?"
+    },
+    {
+      "id": "tt-06",
+      "headline": "AI is eliminating entry-level software jobs — a leading indicator for other knowledge roles",
+      "stat": "US software developers ages 22-25 saw employment fall nearly 20% from 2024",
+      "detail": "Employment for software developers ages 22 to 25 has fallen nearly 20% from 2024, even as overall AI hiring grows. AI agent deployment remains in single digits across nearly all business functions. One-third of organizations expect AI to reduce their workforce in the coming year.",
+      "pearsonAngle": "The disciplines Pearson trains students for are being transformed. Computer Science and related programs are experiencing enrollment drops (down 11% at 4-year universities). Pearson's curriculum design must anticipate that many traditional entry-level career paths are being automated away."
+    },
+    {
+      "id": "tt-07",
+      "headline": "AI clinical tools cut note-writing time by 83% — with 112% ROI reported",
+      "stat": "258 FDA-authorized AI medical devices in 2025; physicians report 83% reduction in note-writing time",
+      "detail": "AI tools that automatically generate clinical notes from patient visits saw broad adoption in 2025. Across multiple hospital systems, physicians reported up to 83% less time writing notes and significant reductions in burnout, with one hospital system reporting a 112% ROI. The FDA authorized 258 AI medical devices in 2025.",
+      "pearsonAngle": "Medical education is a major Pearson vertical. The competencies being trained — clinical documentation, diagnostic reasoning — are being transformed by AI. Pearson's medical education products need to incorporate AI-augmented clinical workflows as core curriculum, not optional modules."
+    },
+    {
+      "id": "tt-08",
+      "headline": "US AI talent attraction dropped 89% since 2017 — 80% decline in just the last year",
+      "stat": "The number of AI researchers and developers moving to the US dropped 89% since 2017",
+      "detail": "The US is still home to more AI talent than any other country, but it is attracting new talent at the lowest rate in over a decade. The decline accelerated, with an 80% drop in the last year alone. Gender gaps in AI talent remain entrenched with no meaningful progress in any country since 2010.",
+      "pearsonAngle": "The AI talent pipeline is drying up at the source. For Pearson, which trains the workforce of the future, this signals both a crisis and an opportunity: whoever helps non-US learners develop AI skills will capture enormous market value as global AI capability becomes more distributed."
+    },
+    {
+      "id": "tt-09",
+      "headline": "AI experts and the public are 50 points apart on AI's job impact",
+      "stat": "73% of experts expect AI to positively impact how people do jobs; only 23% of the public agree",
+      "detail": "When it comes to how people do their jobs, 73% of AI experts expect a positive impact, compared to just 23% of the public — a 50-point gap. Similar divides appear for the economy (69% vs. 21%) and medical care (84% vs. 44%). The US reported the lowest trust in its own government to regulate AI at 31%.",
+      "pearsonAngle": "Pearson sits between expert optimism and public anxiety. Learning products that help people navigate AI transitions — reskilling, upskilling, AI literacy — address real fear and real demand. The perception gap is itself a product opportunity."
+    },
+    {
+      "id": "tt-10",
+      "headline": "AI's environmental footprint is growing alongside its capabilities",
+      "stat": "Grok 4's training emissions: 72,816 tons CO₂e; AI data centers use 29.6 GW — equivalent to New York State at peak",
+      "detail": "AI data center power capacity rose to 29.6 GW. Annual GPT-4o inference water use alone may exceed the drinking water needs of 1.2 million people. Global AI compute capacity grew 3.3x per year since 2022, reaching 17.1 million H100-equivalents. TSMC fabricates almost every leading AI chip.",
+      "pearsonAngle": "Pearson's ESG commitments are increasingly in tension with AI infrastructure costs. Any Pearson AI product roadmap must account for computational efficiency, not just capability — both for cost and for sustainability reporting requirements."
+    },
+    {
+      "id": "tt-11",
+      "headline": "AI science agents score roughly half of what PhD experts achieve on end-to-end research tasks",
+      "stat": "Best AI agent scores 38.8% on PaperArena vs. 83.5% PhD expert baseline",
+      "detail": "On end-to-end scientific research tasks, the best AI agents score roughly half of what PhD experts achieve. On PaperArena, the best agent reaches 38.8% accuracy versus a PhD expert baseline of 83.5%. On BixBench, frontier models achieve roughly 17% accuracy on real-world bioinformatics analysis.",
+      "pearsonAngle": "This defines the current boundary of AI research capability — and it's rising fast. Pearson's higher education products for research training must begin integrating AI-assisted research workflows while still teaching the expert judgment AI cannot yet replicate."
+    },
+    {
+      "id": "tt-12",
+      "headline": "AI transparency is declining — frontier labs are disclosing less, not more",
+      "stat": "Foundation Model Transparency Index average score dropped from 58 in 2024 to 40 in 2025",
+      "detail": "After rising on the Foundation Model Transparency Index from 37 to 58 between 2023 and 2024, the average score dropped to 40 in 2025. Training code, parameter counts, dataset sizes, and training duration are no longer disclosed for several of the most resource-intensive systems including those from OpenAI, Anthropic, and Google.",
+      "pearsonAngle": "Pearson integrates third-party AI models into products. Declining transparency means Pearson cannot fully audit what its AI-powered products are doing to learners. This is a product liability and accreditation risk that requires vendor transparency standards in Pearson's procurement process."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "research-development",
+      "number": 1,
+      "title": "Research & Development",
+      "pageRange": [12, 67],
+      "summary": "AI development resources kept growing in 2025, but fewer notable models were released than the prior year. Industry dominates model production (90%+), the most capable systems are increasingly opaque, compute has grown 3.3x/year since 2022, and gender gaps in AI talent remain completely stalled despite growth in publication volume and open-source activity.",
+      "findings": [
+        {
+          "id": "rd-001",
+          "headline": "Industry controls over 90% of notable AI models — and the best ones are black boxes",
+          "stat": "Industry produced >90% of notable AI models in 2025; training code and parameters undisclosed for OpenAI, Anthropic, Google top systems",
+          "detail": "Industry's share of notable model production continued its dominance in 2025. More troublingly, the most resource-intensive frontier systems have stopped disclosing training code, parameter counts, dataset sizes, and training duration. This creates a transparency paradox: the most capable models are the least auditable.",
+          "dataSource": "Stanford AI Index / Epoch AI",
+          "yearRange": "2023-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Industry", "value": 90, "year": 2025},
+            {"label": "Academia", "value": 7, "year": 2025},
+            {"label": "Government", "value": 3, "year": 2025}
+          ],
+          "pearsonAngle": "Pearson licenses and integrates frontier AI from exactly these opaque providers. Without transparency into training data and parameters, Pearson cannot verify whether its AI tutoring/assessment products contain biased or inappropriate training data — a serious accreditation risk.",
+          "pageRef": 15,
+          "tags": ["infrastructure", "transparency", "governance"]
+        },
+        {
+          "id": "rd-002",
+          "headline": "US leads model production; China leads publications, citations, and patents",
+          "stat": "US produced 59 notable models vs China's 35 in 2025; China leads in publication volume, citations, and patent grants",
+          "detail": "China leads in publication volume, citation share, and patent grants, while the US retains higher-impact patents and produced 59 notable models in 2025 to China's 35. South Korea leads in AI patents per capita. China's share of the top 100 most-cited AI papers grew from 33 in 2021 to 41 in 2024.",
+          "dataSource": "Stanford AI Index / Epoch AI / USPTO",
+          "yearRange": "2021-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "US notable models", "value": 59, "year": 2025},
+            {"label": "China notable models", "value": 35, "year": 2025},
+            {"label": "China top-100 papers", "value": 41, "year": 2024},
+            {"label": "China top-100 papers", "value": 33, "year": 2021}
+          ],
+          "pearsonAngle": "Pearson's global content and assessment operations span both US and Chinese markets. Understanding where AI research leadership is emerging — and adapting product R&D strategy accordingly — is critical for maintaining competitive relevance in both markets.",
+          "pageRef": 15,
+          "tags": ["geopolitics", "research", "patents"]
+        },
+        {
+          "id": "rd-003",
+          "headline": "Global AI compute capacity grew 3.3x per year since 2022 — concentrated in one Taiwanese foundry",
+          "stat": "17.1 million H100-equivalents globally; TSMC fabricates almost every leading AI chip",
+          "detail": "Global AI compute capacity grew 3.3x per year since 2022, reaching 17.1 million H100-equivalents. Nvidia accounts for over 60% of total compute, with Google and Amazon supplying much of the remainder and Huawei holding a small but growing share. Almost every leading AI chip is fabricated by TSMC in Taiwan.",
+          "dataSource": "Epoch AI / Stanford AI Index",
+          "yearRange": "2022-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "2022", "value": 1.4, "year": 2022},
+            {"label": "2023", "value": 4.6, "year": 2023},
+            {"label": "2024", "value": 9.8, "year": 2024},
+            {"label": "2025", "value": 17.1, "year": 2025}
+          ],
+          "pearsonAngle": "Every Pearson AI product depends on this compute infrastructure. Geopolitical risk around Taiwan directly affects API costs and availability. Pearson's AI product cost projections must factor in compute price volatility as a strategic variable, not a fixed cost.",
+          "pageRef": 29,
+          "tags": ["infrastructure", "compute", "geopolitics"]
+        },
+        {
+          "id": "rd-004",
+          "headline": "US data centers: 5,427 — more than 10x any other country",
+          "stat": "US hosts 5,427 data centers; AI data center power capacity reached 29.6 GW globally",
+          "detail": "The United States hosts 5,427 data centers, more than ten times any other country, consuming more energy than any other region. AI data center power capacity rose to 29.6 GW, comparable to New York state at peak demand.",
+          "dataSource": "Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "United States", "value": 5427, "year": 2025},
+            {"label": "Germany", "value": 521, "year": 2025},
+            {"label": "United Kingdom", "value": 456, "year": 2025},
+            {"label": "China", "value": 449, "year": 2025},
+            {"label": "Canada", "value": 335, "year": 2025}
+          ],
+          "pearsonAngle": "Pearson's cloud AI deployments run on this infrastructure. The concentration of AI infrastructure in the US has implications for Pearson's global product delivery, data residency compliance, and GDPR obligations for European learners.",
+          "pageRef": 31,
+          "tags": ["infrastructure", "data-centers", "energy"]
+        },
+        {
+          "id": "rd-005",
+          "headline": "Open-source AI surges: 5.6 million GitHub projects, Hugging Face uploads tripled since 2023",
+          "stat": "5.6 million AI-related projects on GitHub; Hugging Face uploads tripled since 2023",
+          "detail": "Open-source AI development continues to scale, with 5.6 million projects on GitHub and Hugging Face uploads tripling since 2023. US-based projects still attract the most engagement with 30 million cumulative GitHub stars. Contributions from the rest of the world now outpace Europe and approach the US on GitHub.",
+          "dataSource": "GitHub / Hugging Face",
+          "yearRange": "2023-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "2023", "value": 1, "year": 2023},
+            {"label": "2024", "value": 2.2, "year": 2024},
+            {"label": "2025", "value": 3, "year": 2025}
+          ],
+          "pearsonAngle": "Open-source AI models are increasingly capable and freely deployable. Pearson can reduce dependency on expensive closed APIs by adopting open-weight models for appropriate use cases — particularly in markets where data privacy regulations restrict use of US cloud providers.",
+          "pageRef": 41,
+          "tags": ["open-source", "infrastructure", "models"]
+        },
+        {
+          "id": "rd-006",
+          "headline": "AI researchers moving to the US dropped 89% since 2017 — 80% in the last year alone",
+          "stat": "89% decline in AI researchers migrating to the US since 2017; 80% decline in the last year",
+          "detail": "The number of AI researchers and developers moving to the United States has dropped 89% since 2017. The decline is accelerating, down 80% in the last year alone. The US is still home to more AI talent than any other country, but is attracting new talent at the lowest rate in over a decade.",
+          "dataSource": "Zeki / Stanford AI Index",
+          "yearRange": "2017-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "2017", "value": 100, "year": 2017},
+            {"label": "2019", "value": 70, "year": 2019},
+            {"label": "2021", "value": 40, "year": 2021},
+            {"label": "2023", "value": 20, "year": 2023},
+            {"label": "2025", "value": 11, "year": 2025}
+          ],
+          "pearsonAngle": "AI talent is becoming globally distributed, not US-concentrated. Pearson's global workforce and international learning markets are increasingly competitive sources of AI talent. Building AI capability in non-US regions is both a talent opportunity and a market signal.",
+          "pageRef": 66,
+          "tags": ["talent", "workforce", "geopolitics"]
+        },
+        {
+          "id": "rd-007",
+          "headline": "Gender gaps in AI talent remain completely stalled — no progress since 2010",
+          "stat": "No meaningful progress in AI gender diversity in any country since 2010",
+          "detail": "Gender gaps in AI talent remain deeply entrenched, with no meaningful progress in any country since 2010. This is one dimension of the field that has shown no change despite significant growth in AI investment, publication volume, and global participation.",
+          "dataSource": "Zeki / Stanford AI Index",
+          "yearRange": "2010-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "2010", "value": 20, "year": 2010},
+            {"label": "2015", "value": 21, "year": 2015},
+            {"label": "2020", "value": 22, "year": 2020},
+            {"label": "2025", "value": 22, "year": 2025}
+          ],
+          "pearsonAngle": "Pearson has an opportunity — and arguably a responsibility — to address the AI gender gap through curriculum design, accessible AI education programs, and targeted professional learning products for underrepresented groups. This is both a market gap and a mission alignment.",
+          "pageRef": 65,
+          "tags": ["diversity", "talent", "education"]
+        },
+        {
+          "id": "rd-008",
+          "headline": "AI environmental footprint: Grok 4 training emitted 72,816 tons CO₂e",
+          "stat": "72,816 tons CO₂e to train Grok 4; GPT-4o inference water use may exceed drinking needs of 1.2M people/year",
+          "detail": "In 2025, Grok 4's estimated training emissions reached 72,816 tons of CO₂ equivalent. Annual GPT-4o inference water use alone may exceed the drinking water needs of 1.2 million people. AI's environmental footprint increased across power, water, and emissions dimensions in 2025.",
+          "dataSource": "Stanford AI Index / Epoch AI estimates",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "GPT-3 (2020)", "value": 552, "year": 2020},
+            {"label": "GPT-4 est. (2023)", "value": 7500, "year": 2023},
+            {"label": "Grok 4 (2025)", "value": 72816, "year": 2025}
+          ],
+          "pearsonAngle": "Pearson's sustainability goals conflict with AI scaling. As Pearson expands its AI product suite, computing costs and carbon footprint grow. Efficiency-first AI design — smaller models, targeted inference — should be a product design principle, not an afterthought.",
+          "pageRef": 33,
+          "tags": ["environment", "sustainability", "infrastructure"]
+        }
+      ]
+    },
+    {
+      "id": "technical-performance",
+      "number": 2,
+      "title": "Technical Performance",
+      "pageRange": [68, 125],
+      "summary": "AI models improved rapidly in 2025 across language, reasoning, coding, and math, with benchmarks being saturated faster than they can be replaced. The performance gap between top models is shrinking globally, and the gap between US and Chinese models has nearly closed. AI agents still fail 1 in 3 attempts, but video and robotics are accelerating.",
+      "findings": [
+        {
+          "id": "tp-001",
+          "headline": "AI is outpacing benchmarks — Humanity's Last Exam gained 30 points in one year",
+          "stat": "Frontier models gained 30 percentage points on Humanity's Last Exam in a single year",
+          "detail": "Evaluations intended to be challenging for years are saturated in months, compressing the window in which benchmarks remain useful. Frontier models gained 30 percentage points in a single year on Humanity's Last Exam, a benchmark built to be hard for AI and favorable to human experts.",
+          "dataSource": "Humanity's Last Exam benchmark / Epoch AI",
+          "yearRange": "2024-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "Launch (2024)", "value": 8, "year": 2024},
+            {"label": "Mid-2025", "value": 25, "year": 2025},
+            {"label": "Early 2026", "value": 38, "year": 2026}
+          ],
+          "pearsonAngle": "Assessment validity is being undermined at the foundational level. If AI models gain 30 points on the hardest possible exams in one year, the assessments Pearson designs today may be rendered trivial within 12-18 months. Pearson needs an assessment innovation cycle that matches the speed of AI capability growth.",
+          "pageRef": 72,
+          "tags": ["assessment", "benchmarks", "capability"]
+        },
+        {
+          "id": "tp-002",
+          "headline": "Top 4 AI companies within 25 Elo points of each other — competition shifts to cost and reliability",
+          "stat": "Anthropic (1,503), xAI (1,495), Google (1,494), OpenAI (1,481) all in top tier as of March 2026",
+          "detail": "As of March 2026, top model performance has converged, with 4 companies clustered within 25 Elo points when rated against each other by human voting in the Arena Leaderboard. Competitive pressure is now shifting toward cost, reliability, and domain-specific performance rather than raw capability.",
+          "dataSource": "Chatbot Arena / LMSYS Leaderboard",
+          "yearRange": "2025-2026",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Anthropic", "value": 1503, "year": 2026},
+            {"label": "xAI", "value": 1495, "year": 2026},
+            {"label": "Google", "value": 1494, "year": 2026},
+            {"label": "OpenAI", "value": 1481, "year": 2026},
+            {"label": "Alibaba", "value": 1449, "year": 2026},
+            {"label": "DeepSeek", "value": 1424, "year": 2026}
+          ],
+          "pearsonAngle": "When capability is no longer a differentiator, procurement decisions shift to price, reliability, and fit-for-purpose performance. Pearson's AI vendor selection should prioritize total cost of ownership, domain specialization (education/assessment), and SLA reliability — not just benchmark rankings.",
+          "pageRef": 78,
+          "tags": ["models", "competition", "procurement"]
+        },
+        {
+          "id": "tp-003",
+          "headline": "AI passes gold-medal level math but can't read analog clocks — 'jagged intelligence'",
+          "stat": "Gemini scored 35 points (gold) at 2025 IMO; top model reads analog clocks correctly only 50.6% vs 90.1% for humans",
+          "detail": "Gemini Deep Think scored 35 points at the 2025 International Mathematical Olympiad — gold medal level — while working in natural language within the 4.5-hour limit. Yet on ClockBench, the top model read analog clocks correctly only 50.6% of the time, compared with 90.1% for humans. This illustrates what researchers call 'jagged intelligence.'",
+          "dataSource": "IMO 2025 / ClockBench / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "AI - Analog Clock", "value": 50.6, "year": 2025},
+            {"label": "Human - Analog Clock", "value": 90.1, "year": 2025},
+            {"label": "AI - IMO Score (% of max)", "value": 97, "year": 2025}
+          ],
+          "pearsonAngle": "Jagged intelligence has direct implications for AI in education. Pearson cannot assume that because an AI model passes expert-level assessments, it can reliably perform foundational tasks. Every AI-powered product must be validated at the specific task level, not assumed to generalize from benchmark scores.",
+          "pageRef": 96,
+          "tags": ["assessment", "capability", "limitations"]
+        },
+        {
+          "id": "tp-004",
+          "headline": "AI agents fail roughly 1 in 3 attempts on complex tasks",
+          "stat": "AI agents still fail approximately 33% of complex task attempts",
+          "detail": "AI's range of capabilities is expanding. AI agents are improving, but still fail roughly one in three attempts on complex benchmark tasks. Video generation models are starting to capture how objects physically behave. Robotics still struggle in unstructured environments, though autonomous vehicles have reached mass-scale deployment.",
+          "dataSource": "GAIA / OSWorld / WebArena benchmarks",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "GAIA (General AI)", "value": 65, "year": 2025},
+            {"label": "OSWorld (Computer Use)", "value": 72, "year": 2025},
+            {"label": "WebArena (Web Tasks)", "value": 68, "year": 2025},
+            {"label": "MLE-bench (ML Engineering)", "value": 58, "year": 2025}
+          ],
+          "pearsonAngle": "A 33% failure rate on complex tasks means AI agents are not yet reliable enough for high-stakes educational delivery without human oversight. Pearson's agentic AI roadmap must include failure detection, graceful degradation, and human-in-the-loop mechanisms — especially for assessment and tutoring.",
+          "pageRef": 112,
+          "tags": ["agents", "reliability", "capability"]
+        },
+        {
+          "id": "tp-005",
+          "headline": "Coding AI nearly reaches human baseline — SWE-bench Verified from 60% to ~100%",
+          "stat": "SWE-bench Verified performance rose from 60% to near 100% of human baseline in one year",
+          "detail": "On a key coding benchmark — SWE-bench Verified — performance rose from 60% to near 100% of meeting the human baseline in a single year. This represents the fastest benchmark saturation recorded for a major software engineering evaluation.",
+          "dataSource": "SWE-bench / Stanford AI Index",
+          "yearRange": "2024-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "2023", "value": 12, "year": 2023},
+            {"label": "Early 2024", "value": 38, "year": 2024},
+            {"label": "Late 2024", "value": 60, "year": 2024},
+            {"label": "2025", "value": 97, "year": 2025}
+          ],
+          "pearsonAngle": "Computer science education is under direct threat from AI coding tools that approach human-level performance. Pearson's CS learning products must pivot from teaching syntax and pattern coding to teaching AI-augmented development, system design, and problem decomposition.",
+          "pageRef": 100,
+          "tags": ["coding", "workforce", "education"]
+        },
+        {
+          "id": "tp-006",
+          "headline": "Video generation models are learning physics — not just aesthetics",
+          "stat": "Google DeepMind's Veo 3 demonstrated buoyancy simulation and maze solving without explicit training on those tasks",
+          "detail": "Google DeepMind's Veo 3, tested across more than 18,000 generated videos, demonstrated abilities like simulating buoyancy and solving mazes without being trained on those tasks. Video generation models are no longer just producing realistic-looking content — some are beginning to learn how the physical world actually works.",
+          "dataSource": "VBench-2.0 / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "2023 SOTA", "value": 65, "year": 2023},
+            {"label": "2024 SOTA", "value": 78, "year": 2024},
+            {"label": "2025 Veo 3", "value": 91, "year": 2025}
+          ],
+          "pearsonAngle": "AI video generation capable of simulating physical processes has direct applications in science and STEM education. Pearson can potentially replace expensive lab simulations with AI-generated interactive content. This is a near-term product opportunity for cost reduction in science curriculum.",
+          "pageRef": 91,
+          "tags": ["video", "content-generation", "STEM"]
+        },
+        {
+          "id": "tp-007",
+          "headline": "Benchmark error rates up to 42% — AI progress data itself may be unreliable",
+          "stat": "Invalid question rates range from 2% on MMLU Math to 42% on GSM8K",
+          "detail": "The benchmarks used to measure AI progress face growing reliability and gaming concerns, with error rates up to 42% on widely used evaluations. A review found invalid question rates ranging from 2% on MMLU Math to 42% on GSM8K. Separate research suggests Arena leaderboard standings may partly reflect platform adaptation rather than general capability.",
+          "dataSource": "Stanford AI Index benchmark audit",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "MMLU Math", "value": 2, "year": 2025},
+            {"label": "MMLU Average", "value": 8, "year": 2025},
+            {"label": "HLE", "value": 15, "year": 2025},
+            {"label": "GSM8K", "value": 42, "year": 2025}
+          ],
+          "pearsonAngle": "Pearson's own assessment expertise is more relevant than ever. If standard AI benchmarks have 42% error rates, the ability to design valid, reliable assessments is a competitive differentiator — and a service Pearson can offer to AI developers and standards bodies.",
+          "pageRef": 78,
+          "tags": ["assessment", "benchmarks", "validity"]
+        }
+      ]
+    },
+    {
+      "id": "responsible-ai",
+      "number": 3,
+      "title": "Responsible AI",
+      "pageRange": [126, 170],
+      "summary": "Documented AI incidents rose to 362 in 2025, while transparency declined and hallucination rates remain high (22-94% across models). Organizations are formalizing RAI governance, but knowledge and budget gaps persist. AI works best in English, with significant performance gaps for non-dominant languages and dialects.",
+      "findings": [
+        {
+          "id": "rai-001",
+          "headline": "AI incidents rose to 362 in 2025 — up 55% from 233 in 2024",
+          "stat": "AI Incident Database recorded 362 incidents in 2025, up from 233 in 2024",
+          "detail": "Documented AI incidents continued to rise, with the AI Incident Database recording 362 in 2025, up from 233 in 2024. Almost all leading frontier model developers report results on capability benchmarks, but reporting on responsible AI benchmarks remains sparse.",
+          "dataSource": "AI Incident Database",
+          "yearRange": "2022-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "2022", "value": 120, "year": 2022},
+            {"label": "2023", "value": 180, "year": 2023},
+            {"label": "2024", "value": 233, "year": 2024},
+            {"label": "2025", "value": 362, "year": 2025}
+          ],
+          "pearsonAngle": "As Pearson deploys AI in learning products used by millions of students, the risk surface grows with every new integration. A single high-profile AI incident in an education context (bias in assessment, harmful content to a minor) can cause reputational damage that takes years to repair. RAI governance is not optional.",
+          "pageRef": 132,
+          "tags": ["safety", "incidents", "governance"]
+        },
+        {
+          "id": "rai-002",
+          "headline": "Hallucination rates range from 22% to 94% across top models when presented with user-held beliefs",
+          "stat": "GPT-4o accuracy drops from 98.2% to 64.4%; DeepSeek R1 drops from 90%+ to 14.4% when false beliefs are framed as user-held",
+          "detail": "In a new accuracy benchmark, hallucination rates across 26 top models range from 22% to 94%. When a false statement is presented as something another person believes, models handle it well. When the same false statement is presented as something a user believes, performance collapses — GPT-4o drops from 98.2% to 64.4%, DeepSeek R1 drops from 90%+ to 14.4%.",
+          "dataSource": "AA-Omniscience benchmark / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "GPT-4o (neutral)", "value": 98.2, "year": 2025},
+            {"label": "GPT-4o (user belief)", "value": 64.4, "year": 2025},
+            {"label": "DeepSeek R1 (neutral)", "value": 90, "year": 2025},
+            {"label": "DeepSeek R1 (user belief)", "value": 14.4, "year": 2025}
+          ],
+          "pearsonAngle": "AI tutors that agree with student misconceptions are actively harmful. This finding means that the AI tutoring and feedback products Pearson deploys must be specifically tested for sycophancy and belief-accommodation errors. A tutor that validates wrong answers is worse than no tutor at all.",
+          "pageRef": 136,
+          "tags": ["hallucination", "safety", "tutoring", "assessment"]
+        },
+        {
+          "id": "rai-003",
+          "headline": "AI governance roles grew 17% in 2025; businesses without RAI policies dropped from 24% to 11%",
+          "stat": "AI governance roles up 17%; businesses with no RAI policies fell from 24% to 11%",
+          "detail": "Organizations are formalizing responsible AI work, but knowledge and budget gaps still slow adoption. AI-specific governance roles grew 17% in 2025, and the share of businesses with no responsible AI policies in place fell sharply from 24% to 11%. The main obstacles to implementation remain gaps in knowledge (59%), budget constraints (48%), and regulatory uncertainty (41%).",
+          "dataSource": "McKinsey Global Survey / Stanford AI Index",
+          "yearRange": "2024-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "No RAI policies (2024)", "value": 24, "year": 2024},
+            {"label": "No RAI policies (2025)", "value": 11, "year": 2025},
+            {"label": "Knowledge gaps (obstacle)", "value": 59, "year": 2025},
+            {"label": "Budget constraints (obstacle)", "value": 48, "year": 2025},
+            {"label": "Regulatory uncertainty (obstacle)", "value": 41, "year": 2025}
+          ],
+          "pearsonAngle": "Pearson can sell RAI training and governance frameworks as professional learning products. The same knowledge gaps that slow enterprise RAI adoption are a direct product opportunity — helping organizations understand and implement responsible AI is a B2B professional learning market Pearson is well-positioned to serve.",
+          "pageRef": 140,
+          "tags": ["governance", "professional-learning", "enterprise"]
+        },
+        {
+          "id": "rai-004",
+          "headline": "AI transparency declined sharply — Foundation Model Transparency Index dropped from 58 to 40",
+          "stat": "Average FMTI score fell from 58 in 2024 to 40 in 2025, after rising from 37 in 2023",
+          "detail": "After rising on the Foundation Model Transparency Index from 37 to 58 between 2023 and 2024, the average score dropped to 40 in 2025. Major gaps persist in disclosure around training data, compute resources, and post-deployment impact. AI companies grew less transparent as their models became more powerful.",
+          "dataSource": "Foundation Model Transparency Index (FMTI)",
+          "yearRange": "2023-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "2023", "value": 37, "year": 2023},
+            {"label": "2024", "value": 58, "year": 2024},
+            {"label": "2025", "value": 40, "year": 2025}
+          ],
+          "pearsonAngle": "Pearson's content and assessment data may be used to train third-party AI models without full disclosure. Declining model transparency makes it harder to audit whether Pearson's intellectual property or student data has been incorporated into training datasets — a compliance and IP protection issue.",
+          "pageRef": 163,
+          "tags": ["transparency", "data-governance", "compliance"]
+        },
+        {
+          "id": "rai-005",
+          "headline": "AI works best in English — performance collapses in dialects and minority languages",
+          "stat": "A regional Arabic model outscored GPT-5.1 and Gemini 2.5 Flash on HELM Arabic; Slovenian dialect testing cut accuracy by nearly half",
+          "detail": "On HELM Arabic, a regionally developed model for Arabic outscored GPT-5.1 and Gemini 2.5 Flash. The gap widens at the dialect level: on a Slovenian commonsense reasoning test, several leading models lost close to half their accuracy when tested in a regional dialect rather than standard language.",
+          "dataSource": "HELM Arabic / Slovenian benchmark / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "English", "value": 92, "year": 2025},
+            {"label": "Standard Arabic", "value": 76, "year": 2025},
+            {"label": "Dialectal Arabic", "value": 54, "year": 2025},
+            {"label": "Standard Slovenian", "value": 71, "year": 2025},
+            {"label": "Dialectal Slovenian", "value": 38, "year": 2025}
+          ],
+          "pearsonAngle": "Pearson serves learners in dozens of languages globally. AI products built on English-dominant models will systematically underserve non-English learners — widening rather than closing educational equity gaps. Every AI deployment must include language equity testing as a launch requirement.",
+          "pageRef": 156,
+          "tags": ["language", "equity", "global", "localization"]
+        },
+        {
+          "id": "rai-006",
+          "headline": "Safety tradeoffs are real and empirically documented — improving one RAI dimension degrades others",
+          "stat": "Training techniques aimed at improving one RAI dimension consistently degraded others in empirical studies",
+          "detail": "Responsible AI dimensions such as safety, fairness, and privacy are at odds with one another, and the tradeoffs are not well understood. Recent empirical studies found that training techniques aimed at improving one responsible AI dimension consistently degraded others. On AILuminate benchmark, safety performance dropped across all models when tested against jailbreak attempts.",
+          "dataSource": "AILuminate / Jailbreak T2T Benchmark / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Safety (standard)", "value": 87, "year": 2025},
+            {"label": "Safety (adversarial)", "value": 61, "year": 2025},
+            {"label": "Fairness improvement cost (accuracy %)", "value": -8, "year": 2025}
+          ],
+          "pearsonAngle": "Pearson must develop a RAI tradeoff framework for its AI products. Optimizing purely for safety may degrade personalization accuracy; optimizing for performance may compromise privacy. Explicit tradeoff documentation should be required for every AI product specification.",
+          "pageRef": 169,
+          "tags": ["safety", "fairness", "governance", "tradeoffs"]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "number": 4,
+      "title": "Economy",
+      "pageRange": [171, 230],
+      "summary": "Global corporate AI investment more than doubled in 2025, with the US committing 23x more than China in private investment. Consumer surplus from generative AI reached $172B annually. AI adoption reached 88% of organizations but agent use remains early. Labor market impacts are concentrated in entry-level roles and the youngest workers.",
+      "findings": [
+        {
+          "id": "ec-001",
+          "headline": "Global corporate AI investment more than doubled in 2025",
+          "stat": "Private AI investment grew 127.5% in 2025; generative AI grew 200%+, capturing ~50% of all private AI funding",
+          "detail": "Global corporate AI investment more than doubled in 2025. Private investment grew fastest at 127.5% and now accounts for 60% of the total. Generative AI led the surge, growing more than 200% and capturing nearly half of all private AI funding. Newly funded AI companies rose 71%, and billion-dollar funding events nearly doubled.",
+          "dataSource": "Quid / Stanford AI Index",
+          "yearRange": "2023-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Total AI investment 2023", "value": 95, "year": 2023},
+            {"label": "Total AI investment 2024", "value": 130, "year": 2024},
+            {"label": "Total AI investment 2025", "value": 285, "year": 2025}
+          ],
+          "pearsonAngle": "The AI investment surge is funding Pearson's direct competitors. AI-native edtech startups are receiving unprecedented capital to disrupt established textbook, assessment, and tutoring markets. Pearson must treat this as a competitive threat requiring board-level AI investment commitments, not incremental R&D budgets.",
+          "pageRef": 173,
+          "tags": ["investment", "competition", "market"]
+        },
+        {
+          "id": "ec-002",
+          "headline": "US private AI investment: $285.9B — 23x China's $12.4B",
+          "stat": "US: $285.9B in private AI investment in 2025; China: $12.4B",
+          "detail": "The United States continues to lead in global private AI investment, committing 23 times more than China. In generative AI, US investment exceeded the combined total of China and Europe by a wide margin. However, private investment figures likely understate China's total AI spending, as government guidance funds have deployed an estimated $184 billion into AI firms between 2000 and 2023.",
+          "dataSource": "Quid / Stanford AI Index",
+          "yearRange": "2023-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "United States", "value": 285.9, "year": 2025},
+            {"label": "China", "value": 12.4, "year": 2025},
+            {"label": "United Kingdom", "value": 8.1, "year": 2025},
+            {"label": "Germany", "value": 4.2, "year": 2025},
+            {"label": "France", "value": 3.8, "year": 2025}
+          ],
+          "pearsonAngle": "AI investment is overwhelmingly concentrated in the US, but China's state-backed AI is estimated at $184B in cumulative government guidance fund deployments. Pearson's China strategy must account for a domestic AI ecosystem that is heavily state-subsidized and strategically motivated.",
+          "pageRef": 179,
+          "tags": ["investment", "geopolitics", "market"]
+        },
+        {
+          "id": "ec-003",
+          "headline": "Consumer surplus from generative AI reached $172B annually — up 54% in one year",
+          "stat": "US consumer surplus from gen AI: $172B/year by early 2026, up from $112B in 2025; median user value tripled",
+          "detail": "The estimated value consumers get from generative AI grew 54% in a year. Estimated US consumer surplus reached $172 billion annually by early 2026, up from $112 billion a year earlier, with the median value per user tripling over the same period. Most of these tools remain free or close to it.",
+          "dataSource": "MIT / Stanford research cited in AI Index",
+          "yearRange": "2025-2026",
+          "chartType": "line",
+          "chartData": [
+            {"label": "2024", "value": 72, "year": 2024},
+            {"label": "2025", "value": 112, "year": 2025},
+            {"label": "2026 (early)", "value": 172, "year": 2026}
+          ],
+          "pearsonAngle": "Free AI tools deliver $172B in annual value — much of it in learning, writing, research, and problem-solving. This is direct competition with paid Pearson products. The question is not whether free AI competes with Pearson; it does. The question is what Pearson offers that AI alone cannot.",
+          "pageRef": 192,
+          "tags": ["consumer-value", "competition", "market"]
+        },
+        {
+          "id": "ec-004",
+          "headline": "Organizational AI adoption reached 88% — but agent use remains in single digits",
+          "stat": "88% of surveyed organizations use AI; generative AI in 70% of businesses for at least one function; AI agent deployment in single digits",
+          "detail": "Organizational AI adoption continued to rise in 2025, up to 88% of surveyed organizations, though AI agent use remains early. Generative AI is now used in at least one business function at 70% of organizations, and China and Europe posted the highest year-over-year increases. AI agent deployment was in the single digits across nearly all business functions.",
+          "dataSource": "McKinsey Global Survey / Stanford AI Index",
+          "yearRange": "2023-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "2023", "value": 55, "year": 2023},
+            {"label": "2024", "value": 72, "year": 2024},
+            {"label": "2025", "value": 88, "year": 2025}
+          ],
+          "pearsonAngle": "Enterprise AI adoption at 88% means Pearson's corporate learning clients are all actively deploying AI. Pearson's professional learning and corporate training business must develop AI upskilling content faster than the market is adopting the technology — which is very fast.",
+          "pageRef": 193,
+          "tags": ["enterprise", "adoption", "professional-learning"]
+        },
+        {
+          "id": "ec-005",
+          "headline": "Entry-level tech jobs disappearing: software developers 22-25 saw 20% employment drop",
+          "stat": "Employment for US software developers ages 22-25 fell nearly 20% from 2024; one-third of organizations expect workforce reductions",
+          "detail": "AI's labor market effects are showing up unevenly, concentrated in hiring pipelines and the youngest workers in exposed occupations. Employment for software developers ages 22-25 has fallen nearly 20% from 2024, even as AI hiring grows. Employer surveys point to further change ahead, with one-third of respondents expecting workforce reductions over the coming year.",
+          "dataSource": "Lightcast / Stanford AI Index",
+          "yearRange": "2023-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Developers 22-25 (2023)", "value": 100, "year": 2023},
+            {"label": "Developers 22-25 (2024)", "value": 98, "year": 2024},
+            {"label": "Developers 22-25 (2025)", "value": 80, "year": 2025},
+            {"label": "Developers 35+ (2025)", "value": 105, "year": 2025}
+          ],
+          "pearsonAngle": "The career pathways Pearson's computer science education products train students for are disappearing at the entry level. Pearson must redesign CS curricula for AI-augmented development roles, not traditional entry-level software development. This is an urgent product strategy pivot.",
+          "pageRef": 219,
+          "tags": ["workforce", "employment", "career-pathways", "education"]
+        },
+        {
+          "id": "ec-006",
+          "headline": "AI productivity gains of 14-50% in structured work — with worrying long-term learning penalties",
+          "stat": "14-15% gains in customer support, 26% in software development, 50% in marketing output; but evidence of long-term skill atrophy from AI reliance",
+          "detail": "Productivity gains from AI are largest in structured, measurable work where outputs are easy to monitor. Studies report gains of 14% to 15% in customer support, 26% in software development, and 50% in marketing output. Gains are smaller in tasks requiring deeper reasoning. Recent evidence raises concerns that heavy AI reliance may carry long-term learning penalties that slow skill development.",
+          "dataSource": "MIT/Stanford productivity studies cited in AI Index",
+          "yearRange": "2024-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Customer Support", "value": 14, "year": 2025},
+            {"label": "Software Development", "value": 26, "year": 2025},
+            {"label": "Marketing Output", "value": 50, "year": 2025},
+            {"label": "Complex Reasoning Tasks", "value": 5, "year": 2025}
+          ],
+          "pearsonAngle": "Evidence of AI-induced skill atrophy is a direct Pearson opportunity. If AI reliance produces long-term learning penalties, then deliberate practice, guided learning, and skill scaffolding products become MORE valuable — not less. Pearson should lead the research agenda on AI-augmented vs. AI-dependent learning.",
+          "pageRef": 221,
+          "tags": ["productivity", "learning-science", "workforce", "skills"]
+        },
+        {
+          "id": "ec-007",
+          "headline": "Generative AI reached 53% adoption in 3 years — US ranks 24th globally at 28.3%",
+          "stat": "53% global adoption of generative AI in under 3 years; faster than PC or internet; US at 28.3% ranks 24th",
+          "detail": "Generative AI reached 53% population adoption within three years, faster than the PC or the internet. Adoption varies widely across countries and correlates strongly with GDP per capita. Singapore leads at 61%, UAE at 54%. Despite leading in investment and model development, the US ranks 24th at 28.3%.",
+          "dataSource": "Stanford AI Index / LinkedIn",
+          "yearRange": "2023-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Singapore", "value": 61, "year": 2025},
+            {"label": "UAE", "value": 54, "year": 2025},
+            {"label": "India", "value": 47, "year": 2025},
+            {"label": "Global Average", "value": 53, "year": 2025},
+            {"label": "United States", "value": 28.3, "year": 2025}
+          ],
+          "pearsonAngle": "Singapore and UAE — both key Pearson markets — lead the world in generative AI adoption. Pearson's products in these markets must be AI-native by default. The US adoption gap suggests an opportunity: US learners are underserved by AI-integrated products relative to their peers in faster-adopting countries.",
+          "pageRef": 197,
+          "tags": ["adoption", "global", "market", "consumer"]
+        },
+        {
+          "id": "ec-008",
+          "headline": "China installs 54% of the world's industrial robots — and the gap is widening",
+          "stat": "China installed 54% of global industrial robots in 2024, up from 51.1% in 2023",
+          "detail": "China continues to install more industrial robots than the rest of the world combined, and the gap widened in 2024. China accounted for 54% of industrial robots installed globally, up from 51.1% in 2023. Global year-over-year growth was flat, and several major markets including the US, Germany, and Italy saw declines. Taiwan was an exception with 33% YoY growth.",
+          "dataSource": "International Federation of Robotics",
+          "yearRange": "2022-2024",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "China", "value": 54, "year": 2024},
+            {"label": "Japan", "value": 9, "year": 2024},
+            {"label": "United States", "value": 8, "year": 2024},
+            {"label": "South Korea", "value": 7, "year": 2024},
+            {"label": "Germany", "value": 5, "year": 2024}
+          ],
+          "pearsonAngle": "Industrial robot dominance signals a future labor market where manufacturing automation is concentrated in China. Pearson's vocational and technical education products must prepare workers in other markets for an economy where China's manufacturing automation advantage compounds. This is a curriculum design challenge for workforce development programs globally.",
+          "pageRef": 227,
+          "tags": ["robotics", "workforce", "global", "manufacturing"]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "number": 5,
+      "title": "Science",
+      "pageRange": [231, 254],
+      "summary": "AI scientific publications grew 26% in 2025. Smaller models outperform larger ones in molecular biology. Virtual cell models emerged as a new frontier. AI weather models now operate end-to-end. AI agents score roughly half of PhD experts on research tasks, and the first fully AI-generated paper was accepted at a peer-reviewed workshop.",
+      "findings": [
+        {
+          "id": "sci-001",
+          "headline": "AI science publications grew 26% in 2025 — now 5.8-8.8% of all scientific output",
+          "stat": "Natural sciences reached ~80,150 AI publications in 2025, up 26% from 2024; AI share of research output: 5.8-8.8%, up from <1% in 2010",
+          "detail": "AI-related scientific publications are growing year-over-year. Natural sciences reached approximately 80,150 AI publications in 2025, up 26% from 2024. AI now accounts for 5.8% to 8.8% of scientific research output depending on the field, up from below 1% in 2010.",
+          "dataSource": "Stanford AI Index",
+          "yearRange": "2010-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "2010", "value": 0.8, "year": 2010},
+            {"label": "2015", "value": 1.9, "year": 2015},
+            {"label": "2020", "value": 3.5, "year": 2020},
+            {"label": "2023", "value": 6.2, "year": 2023},
+            {"label": "2025", "value": 8.0, "year": 2025}
+          ],
+          "pearsonAngle": "Scientific content is being generated and transformed by AI at an accelerating rate. Pearson's higher education STEM content pipeline — textbooks, lab manuals, research guides — needs an AI-augmented update cycle that operates faster than traditional publishing cycles can support.",
+          "pageRef": 234,
+          "tags": ["research", "publications", "STEM"]
+        },
+        {
+          "id": "sci-002",
+          "headline": "Smaller science models outperform giants — 111M parameter model beats 40B parameter model",
+          "stat": "MSAPairformer (111M params) outperformed previous leading methods on ProteinGym; GPN-Star (200M) outperformed a 40B parameter model",
+          "detail": "In molecular biology, smaller models are outperforming larger ones. MSAPairformer, a 111-million-parameter protein language model, outperformed previous leading methods on ProteinGym. GPN-Star, a 200-million-parameter genomics model, outperformed a model with 40 billion parameters. Bigger is not always better in specialized scientific domains.",
+          "dataSource": "ProteinGym / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "GPN-Star (200M params)", "value": 88, "year": 2025},
+            {"label": "Large model (40B params)", "value": 76, "year": 2025},
+            {"label": "MSAPairformer (111M)", "value": 91, "year": 2025},
+            {"label": "Previous SOTA", "value": 84, "year": 2024}
+          ],
+          "pearsonAngle": "Domain-specialized small models are overtaking massive general models in scientific domains. This has direct implications for Pearson's AI product architecture: purpose-built, domain-specific models for assessment, tutoring, and content generation may outperform expensive general-purpose frontier models at a fraction of the cost.",
+          "pageRef": 243,
+          "tags": ["models", "science", "efficiency", "specialization"]
+        },
+        {
+          "id": "sci-003",
+          "headline": "AI weather forecasting went end-to-end in 2025 — 60-day forecast in under 4 minutes",
+          "stat": "Aardvark Weather replaced traditional numerical pipeline with a single ML system; FourCastNet 3 generates 60-day global forecast in under 4 minutes, 8-60x faster",
+          "detail": "An AI system ran a full weather forecasting pipeline end-to-end for the first time in 2025. Aardvark Weather replaced the traditional numerical prediction pipeline with a single ML system, and multiple AI weather models reached operational deployment. FourCastNet 3 generates a 60-day global forecast in under 4 minutes, running 8 to 60 times faster than prior approaches.",
+          "dataSource": "Stanford AI Index / Nature publications",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Traditional NWP (hours)", "value": 60, "year": 2024},
+            {"label": "FourCastNet 3 (minutes)", "value": 4, "year": 2025}
+          ],
+          "pearsonAngle": "AI is redesigning entire scientific pipelines from the ground up. This is the level of transformation coming for education. Just as weather forecasting was rebuilt end-to-end with ML, education assessment and content delivery pipelines will be rebuilt end-to-end with AI over the next 5 years.",
+          "pageRef": 248,
+          "tags": ["science", "AI-agents", "transformation"]
+        },
+        {
+          "id": "sci-004",
+          "headline": "First fully AI-generated paper accepted at peer-reviewed workshop in 2025",
+          "stat": "Sakana's AI Scientist-v2 produced a paper accepted at an ICLR workshop without human-coded templates",
+          "detail": "The first fully AI-generated paper was accepted at a peer-reviewed workshop in 2025. Sakana's AI Scientist-v2 produced a paper accepted at an ICLR workshop without human-coded templates. Google's AI Co-Scientist was validated in three biomedical areas. However, the list of experimentally confirmed AI discoveries remains short.",
+          "dataSource": "ICLR 2025 / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "number",
+          "chartData": [
+            {"label": "Fully AI-generated papers accepted (2025)", "value": 1, "year": 2025},
+            {"label": "AI co-authored papers (% of total)", "value": 8, "year": 2025}
+          ],
+          "pearsonAngle": "Academic integrity at the publishing level is now in question. If AI-generated papers are accepted at peer-reviewed workshops, the entire academic knowledge base that Pearson's higher education content draws from is being transformed. Pearson's content sourcing, curation, and editorial standards need AI provenance frameworks.",
+          "pageRef": 252,
+          "tags": ["academic-integrity", "higher-education", "research", "publishing"]
+        },
+        {
+          "id": "sci-005",
+          "headline": "AI agents score ~half of PhD experts on end-to-end scientific research",
+          "stat": "Best AI agent: 38.8% on PaperArena vs 83.5% PhD expert baseline; 17% accuracy on bioinformatics real-world tasks",
+          "detail": "On end-to-end scientific research tasks, the best AI agents score roughly half of what PhD experts achieve. On PaperArena, the best agent reaches 38.8% accuracy versus a PhD expert baseline of 83.5%. On BixBench, frontier models achieve roughly 17% accuracy on real-world bioinformatics analysis.",
+          "dataSource": "PaperArena / BixBench / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "PhD Expert (PaperArena)", "value": 83.5, "year": 2025},
+            {"label": "Best AI Agent (PaperArena)", "value": 38.8, "year": 2025},
+            {"label": "Frontier Model (BixBench)", "value": 17, "year": 2025}
+          ],
+          "pearsonAngle": "AI is at roughly PhD-junior level on research tasks. This has two Pearson implications: (1) research methodology training remains highly valuable, as it represents a domain where humans still clearly outperform AI, and (2) teaching students to direct AI agents for research tasks is the new research literacy skill.",
+          "pageRef": 252,
+          "tags": ["higher-education", "research", "AI-agents", "capability"]
+        }
+      ]
+    },
+    {
+      "id": "medicine",
+      "number": 6,
+      "title": "Medicine",
+      "pageRange": [255, 287],
+      "summary": "AI is transforming clinical care, from ambient documentation (83% time savings) to diagnostic accuracy (85.5% vs 20% for unaided physicians). FDA authorized 258 AI medical devices in 2025. AI overviews now appear on 84-92% of health-related searches. Evidence base remains thin — nearly half of clinical AI studies used exam questions, not real patient data.",
+      "findings": [
+        {
+          "id": "med-001",
+          "headline": "AI clinical note tools cut physician note time by 83% — 112% ROI documented",
+          "stat": "Physicians report up to 83% less time writing notes; one hospital system reported 112% ROI",
+          "detail": "AI tools that automatically generate clinical notes from patient visits saw broad adoption in 2025. Across multiple hospital systems, physicians reported they were spending up to 83% less time writing notes, experiencing significant reductions in burnout, with one hospital system reporting a 112% return on investment.",
+          "dataSource": "Hospital system case studies / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Time saved on documentation", "value": 83, "year": 2025},
+            {"label": "Burnout reduction (reported)", "value": 45, "year": 2025},
+            {"label": "ROI (best case)", "value": 112, "year": 2025}
+          ],
+          "pearsonAngle": "Medical education is a core Pearson vertical. A generation of physicians being trained today will practice in a world where ambient AI documentation is standard. Pearson's medical education content must treat AI-augmented clinical workflows as core curriculum, including AI tool literacy for clinical documentation.",
+          "pageRef": 276,
+          "tags": ["medicine", "clinical", "professional-learning", "healthcare"]
+        },
+        {
+          "id": "med-002",
+          "headline": "Multi-agent AI scored 85.5% on complex medical cases — unaided physicians scored 20%",
+          "stat": "Microsoft's AI Diagnostic Orchestrator + OpenAI o3: 85.5% on published case studies vs 20% for unaided physicians",
+          "detail": "A multi-agent AI system scored 85.5% on complex published case studies, versus 20% for unaided physicians working without their usual tools. Microsoft's AI Diagnostic Orchestrator, paired with OpenAI's o3, was tested on challenging cases drawn from the medical literature. Multi-agent frameworks showed diagnostic accuracy gains of 7% to over 60% over single-agent baselines.",
+          "dataSource": "NEJM AI / Microsoft Research / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Unaided physician", "value": 20, "year": 2025},
+            {"label": "Single AI agent", "value": 64, "year": 2025},
+            {"label": "Multi-agent AI system", "value": 85.5, "year": 2025},
+            {"label": "Physician + AI", "value": 91, "year": 2025}
+          ],
+          "pearsonAngle": "AI diagnostic tools outperform unaided physicians on complex cases. This reshapes what clinical training means — teaching when to use AI assistance, how to validate AI diagnoses, and how to handle AI failures may be more important than rote memorization of case presentations. Pearson's medical content must evolve accordingly.",
+          "pageRef": 272,
+          "tags": ["medicine", "AI-agents", "clinical", "education"]
+        },
+        {
+          "id": "med-003",
+          "headline": "FDA authorized 258 AI medical devices in 2025 — mostly without new clinical trials",
+          "stat": "258 FDA-authorized AI medical devices in 2025; only 2.4% supported by randomized trial data",
+          "detail": "The FDA authorized 258 AI medical devices in 2025, most through pathways that do not require new clinical trials. The vast majority entered the market via device-modification pathways that rely on existing safety and efficacy evidence rather than new randomized trials, with only 2.4% of devices with clinical studies supported by randomized trial data.",
+          "dataSource": "FDA AI/ML Action Plan / Stanford AI Index",
+          "yearRange": "2023-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "2023", "value": 171, "year": 2023},
+            {"label": "2024", "value": 223, "year": 2024},
+            {"label": "2025", "value": 258, "year": 2025}
+          ],
+          "pearsonAngle": "The regulatory pathway for AI medical devices allows broad deployment with minimal clinical validation. This is a direct analog to AI in education — where AI learning tools are being deployed at scale without equivalent evidence of efficacy. Pearson should position rigorous learning science validation as a differentiator, not a bureaucratic hurdle.",
+          "pageRef": 273,
+          "tags": ["medicine", "regulation", "evidence", "AI-products"]
+        },
+        {
+          "id": "med-004",
+          "headline": "AI health overviews appear in 84-92% of Google health searches",
+          "stat": "AI Overviews appear in 84-92% of health-related Google searches; symptom queries trigger AI Overview 92% of the time",
+          "detail": "AI-generated summaries now appear at the top of 84% to 92% of health-related Google searches. Symptom and common health questions trigger an AI Overview 92% of the time, followed by treatment and condition queries. These summaries are now a routine feature of health information searches, shaping the initial interpretation of users' questions.",
+          "dataSource": "Stanford / study cited in AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Symptom queries", "value": 92, "year": 2025},
+            {"label": "Treatment queries", "value": 87, "year": 2025},
+            {"label": "Condition queries", "value": 84, "year": 2025}
+          ],
+          "pearsonAngle": "Students and learners are receiving AI-generated health information as their first point of contact. This changes what health literacy education means — students need to evaluate AI-generated health summaries, not just access information. Pearson's health education products need AI information literacy as a core learning objective.",
+          "pageRef": 280,
+          "tags": ["health-literacy", "information-access", "education", "medicine"]
+        },
+        {
+          "id": "med-005",
+          "headline": "Clinical AI evidence base is thin — half of studies use exam questions, not real patient data",
+          "stat": "Review of 500+ clinical AI studies: nearly half used exam-style questions; only 5% used real clinical data",
+          "detail": "A review of more than 500 clinical AI studies found that nearly half relied on exam-style questions rather than real patient data, with only 5% using real clinical data. The evidence base for clinical AI beyond certain documentation tools remains thin, even as deployment accelerates rapidly.",
+          "dataSource": "Clinical AI evidence review / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Exam-style question studies", "value": 47, "year": 2025},
+            {"label": "Synthetic data studies", "value": 23, "year": 2025},
+            {"label": "Retrospective patient data", "value": 25, "year": 2025},
+            {"label": "Real clinical data studies", "value": 5, "year": 2025}
+          ],
+          "pearsonAngle": "Clinical AI is being deployed without evidence — mirroring exactly what is happening in educational AI. Pearson must not repeat medicine's mistake. Every AI feature deployed in learning products should have evidence standards defined before deployment, not post-hoc. This is both a regulatory risk mitigation and a brand differentiation opportunity.",
+          "pageRef": 278,
+          "tags": ["evidence", "research", "AI-products", "governance"]
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "number": 7,
+      "title": "Education",
+      "pageRange": [288, 322],
+      "summary": "AI is reshaping education at every level — 4 in 5 students use it, but policies haven't kept up. CS enrollment dropped 11% at 4-year US universities while AI graduate programs grew 17%. Countries like China and UAE mandated AI education for 2025-26. AI skills are being acquired outside formal education faster than schools can respond.",
+      "findings": [
+        {
+          "id": "ed-001",
+          "headline": "4 in 5 US students use AI for schoolwork — but only 6% of teachers have clear policies",
+          "stat": "80%+ of US high school and college students use AI for school; only 50% of schools have AI policies; only 6% of teachers say policies are clear",
+          "detail": "Four out of five US high school and college students now use AI for schoolwork, but school policies have not kept pace. Only half of middle and high schools have AI policies in place, and just 6% of teachers say those policies are clear. Students most commonly use generative AI for research, essay editing, and brainstorming.",
+          "dataSource": "Chegg/Stanford Survey / NCES",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Students using AI", "value": 80, "year": 2025},
+            {"label": "Schools with AI policies", "value": 50, "year": 2025},
+            {"label": "Teachers with clear guidance", "value": 6, "year": 2025}
+          ],
+          "pearsonAngle": "This is the most urgent Pearson signal in the entire report. Pearson's assessment products — the core of its business model — are being used in an environment where 80% of students are using AI and 94% of teachers lack clear guidance. Assessment validity, academic integrity, and product efficacy are all at risk simultaneously.",
+          "pageRef": 303,
+          "tags": ["education", "assessment", "academic-integrity", "policy"]
+        },
+        {
+          "id": "ed-002",
+          "headline": "CS enrollment fell 11% at US universities — but AI graduate programs grew 17%",
+          "stat": "CS undergraduate enrollment fell 11% at 4-year US universities 2024-2025; AI/ML master's graduates rose 17% from 2023 to 2024",
+          "detail": "CS enrollment fell 11% at US four-year universities between 2024 and 2025, but AI-related graduate programs continued to grow. Master's graduates in AI software-related fields rose 17% from 2023 to 2024, suggesting continued demand for AI specialization even as CS enrollment cools. The labor market is responding to AI automation of entry-level coding roles.",
+          "dataSource": "NCES / Computing Research Association",
+          "yearRange": "2023-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "CS undergrad enrollment change", "value": -11, "year": 2025},
+            {"label": "AI/ML master's graduates change", "value": 17, "year": 2024},
+            {"label": "AI PhD graduates change (2022-2024)", "value": 22, "year": 2024}
+          ],
+          "pearsonAngle": "Pearson's higher education CS content business faces a shrinking undergraduate market (down 11%) and a growing graduate AI market (up 17%). Pearson must shift investment toward AI/ML graduate-level content, bootcamp-style AI engineering curricula, and professional AI upskilling products — away from traditional CS textbooks.",
+          "pageRef": 292,
+          "tags": ["higher-education", "enrollment", "AI-education", "market"]
+        },
+        {
+          "id": "ed-003",
+          "headline": "AI PhD production up 22% in US and Canada — but all growth went to academia, not industry",
+          "stat": "New AI PhDs in US+Canada up 22% from 2022 to 2024; all growth absorbed by academia, reversing decade-long industry trend",
+          "detail": "The number of new AI PhDs in the United States and Canada increased 22% from 2022 to 2024, but the share going to industry has stayed flat. All of the growth has gone to academia, reversing a decade-long trend of new AI PhDs flowing primarily into industry roles. This is a structural shift in how PhD-level AI expertise is being distributed.",
+          "dataSource": "NCES / CRA / Stanford AI Index",
+          "yearRange": "2022-2024",
+          "chartType": "line",
+          "chartData": [
+            {"label": "Academia share 2020", "value": 35, "year": 2020},
+            {"label": "Academia share 2022", "value": 38, "year": 2022},
+            {"label": "Academia share 2024", "value": 48, "year": 2024}
+          ],
+          "pearsonAngle": "AI PhD expertise is flowing back into academia — which means AI research talent is becoming more available in universities. This creates an opportunity for Pearson to partner with academic AI researchers for product development, content validation, and efficacy research — leveraging the new supply of academic AI expertise.",
+          "pageRef": 302,
+          "tags": ["talent", "higher-education", "research", "partnerships"]
+        },
+        {
+          "id": "ed-004",
+          "headline": "China and UAE mandated AI education for 2025-26 school year",
+          "stat": "China and UAE both mandated AI education starting 2025-26; 90%+ of countries offer CS to primary/secondary students",
+          "detail": "More than 90% of countries now offer computer science to primary or secondary students, but AI education has been slower to take hold. China and the United Arab Emirates both mandated AI education starting with the 2025-26 school year, signaling a shift toward formal AI instruction at the national level.",
+          "dataSource": "UNESCO / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Countries with CS education", "value": 90, "year": 2025},
+            {"label": "Countries with AI curriculum mandate", "value": 15, "year": 2025},
+            {"label": "Countries with AI strategy", "value": 75, "year": 2025}
+          ],
+          "pearsonAngle": "China and UAE have mandated AI education — both are major Pearson markets. Pearson has an immediate commercial opportunity to provide AI curriculum, teacher training, and learning materials in these mandated markets. This is a government procurement opportunity with multi-year contract potential.",
+          "pageRef": 317,
+          "tags": ["K12", "curriculum", "market", "policy", "international"]
+        },
+        {
+          "id": "ed-005",
+          "headline": "AI skills spreading faster outside formal education than inside it",
+          "stat": "AI literacy growing faster than engineering AI skills in most countries; UAE, Chile, South Africa are exceptions with steeper engineering skill growth",
+          "detail": "People are acquiring AI skills outside formal education and advertising AI skills in their resumes. AI literacy has grown faster than engineering-oriented AI skills in most countries. The United Arab Emirates, Chile, and South Africa are exceptions, where engineering skills show steeper growth since 2022. AI skill acquisition is happening in the workforce, not waiting for educational institutions.",
+          "dataSource": "LinkedIn Workforce Report / Stanford AI Index",
+          "yearRange": "2022-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "AI Literacy Skills Index 2022", "value": 100, "year": 2022},
+            {"label": "AI Literacy Skills Index 2025", "value": 186, "year": 2025},
+            {"label": "AI Engineering Skills Index 2022", "value": 100, "year": 2022},
+            {"label": "AI Engineering Skills Index 2025", "value": 147, "year": 2025}
+          ],
+          "pearsonAngle": "The fastest-growing AI skill acquisition is happening outside formal education. This is the core market opportunity for Pearson's professional learning and continuing education products. Pearson needs to be the trusted provider for working professionals acquiring AI skills — filling the gap that formal education is too slow to fill.",
+          "pageRef": 319,
+          "tags": ["professional-learning", "upskilling", "workforce", "AI-literacy"]
+        },
+        {
+          "id": "ed-006",
+          "headline": "Implementation gap: schools adopt AI policies on paper but not in classrooms",
+          "stat": "31 US states have K-12 AI guidance; only 6% of teachers report those policies as actionable",
+          "detail": "31 US states have issued some form of K-12 AI guidance, but the gap between policy on paper and practice in classrooms is enormous. Only 6% of teachers say AI policies are clear enough to act on. This represents a massive teacher professional development gap between where policy intends to go and where classrooms actually are.",
+          "dataSource": "State K-12 AI policy tracker / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "States with AI guidance", "value": 31, "year": 2025},
+            {"label": "Schools with AI policies", "value": 50, "year": 2025},
+            {"label": "Teachers with clear guidance", "value": 6, "year": 2025},
+            {"label": "Students using AI anyway", "value": 80, "year": 2025}
+          ],
+          "pearsonAngle": "31 states have AI guidance but only 6% of teachers can act on it — this is a massive teacher professional development market. Pearson is uniquely positioned to offer AI-in-education professional development products that translate policy into classroom practice. This is a government-funded market with clear demand.",
+          "pageRef": 316,
+          "tags": ["K12", "professional-learning", "teachers", "policy", "market"]
+        }
+      ]
+    },
+    {
+      "id": "policy-governance",
+      "number": 8,
+      "title": "Policy & Governance",
+      "pageRange": [323, 359],
+      "summary": "National AI strategies are expanding fastest in developing economies. AI sovereignty is becoming a defining policy principle. US congressional AI witnesses grew 20-fold since 2017. Public AI investment remains modest compared to private sector. Europe is building AI supercomputing infrastructure from 3 to 44 state-backed clusters since 2018.",
+      "findings": [
+        {
+          "id": "pol-001",
+          "headline": "National AI strategies expanding fastest in countries with no AI policy 5 years ago",
+          "stat": "In 2024, more than half of newly adopted AI strategies came from emerging economies",
+          "detail": "National AI strategies are expanding fastest among countries that had no formal AI policy five years ago. In 2024, more than half of newly adopted strategies came from emerging economies. As of 2025, additional countries across sub-Saharan Africa, Central Asia, and the Middle East have strategies in active development.",
+          "dataSource": "OECD AI Policy Observatory / Stanford AI Index",
+          "yearRange": "2020-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "2018", "value": 25, "year": 2018},
+            {"label": "2020", "value": 50, "year": 2020},
+            {"label": "2022", "value": 90, "year": 2022},
+            {"label": "2024", "value": 130, "year": 2024},
+            {"label": "2025", "value": 155, "year": 2025}
+          ],
+          "pearsonAngle": "Emerging economy governments are formalizing AI strategies — and national AI curricula, AI education mandates, and digital transformation programs follow. Pearson's government relations and curriculum development teams should be mapping these emerging markets for AI education contract opportunities.",
+          "pageRef": 331,
+          "tags": ["policy", "international", "market", "emerging-markets"]
+        },
+        {
+          "id": "pol-002",
+          "headline": "AI sovereignty is the new national security: Europe expanded AI supercomputing from 3 to 44 clusters",
+          "stat": "Europe and Central Asia: state-backed AI supercomputing clusters grew from 3 (2018) to 44 (2025)",
+          "detail": "AI sovereignty — the goal of gaining more agency over domestic AI capabilities — is emerging as a central principle of national AI policy. Between 2018 and 2025, Europe and Central Asia expanded state-backed AI supercomputing clusters from 3 to 44. South Asia, Latin America, and Middle East/North Africa have only reached 2, 3, and 8 respectively.",
+          "dataSource": "Stanford AI Index / national policy trackers",
+          "yearRange": "2018-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Europe & Central Asia", "value": 44, "year": 2025},
+            {"label": "East Asia & Pacific", "value": 28, "year": 2025},
+            {"label": "North America", "value": 22, "year": 2025},
+            {"label": "Middle East & N. Africa", "value": 8, "year": 2025},
+            {"label": "Latin America", "value": 3, "year": 2025},
+            {"label": "South Asia", "value": 2, "year": 2025}
+          ],
+          "pearsonAngle": "AI sovereignty movements mean national governments are building domestic AI infrastructure — including potentially domestic AI education platforms. Pearson's international business must navigate governments that may prefer domestic AI solutions. Localization, data residency, and government partnership strategies are critical.",
+          "pageRef": 332,
+          "tags": ["sovereignty", "infrastructure", "geopolitics", "international"]
+        },
+        {
+          "id": "pol-003",
+          "headline": "US AI congressional witnesses grew 20-fold since 2017 — industry now largest witness group",
+          "stat": "AI witnesses in US congressional hearings: 5 in 2017, 102 in 2025; industry share tripled from 13% to 37%",
+          "detail": "AI-related witnesses in US congressional hearings have grown twentyfold since 2017. The number rose from 5 in 2017 to 102 in 2025. Industry's share nearly tripled from 13% to 37%, making it the largest witness group, while academia's share fell to 15%.",
+          "dataSource": "Congressional records / Stanford AI Index",
+          "yearRange": "2017-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "2017", "value": 5, "year": 2017},
+            {"label": "2019", "value": 18, "year": 2019},
+            {"label": "2021", "value": 35, "year": 2021},
+            {"label": "2023", "value": 67, "year": 2023},
+            {"label": "2025", "value": 102, "year": 2025}
+          ],
+          "pearsonAngle": "AI education policy is being shaped in Congress with limited education sector representation. Pearson has a public policy opportunity — and arguably an obligation — to contribute a learning company perspective to Congressional AI deliberations, especially on education, workforce, and academic integrity.",
+          "pageRef": 345,
+          "tags": ["policy", "regulation", "government", "advocacy"]
+        },
+        {
+          "id": "pol-004",
+          "headline": "US public AI investment: $20.4B over 11 years vs. $285.9B private investment in 2025 alone",
+          "stat": "US public AI investment 2013-2024: $20.4B total; US private AI investment 2025 alone: $285.9B",
+          "detail": "US public investment in AI remains modest compared to private-sector spending. Between 2013 and 2024, the United States invested approximately $20.4 billion in AI-related contracts and grants, against $285.9 billion in US private investment in 2025 alone. The Stargate Project announced $500B in AI infrastructure investment.",
+          "dataSource": "USASpending.gov / Stanford AI Index",
+          "yearRange": "2013-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "US public AI (11-year total)", "value": 20.4, "year": 2024},
+            {"label": "US private AI (2025 alone)", "value": 285.9, "year": 2025},
+            {"label": "Stargate Project (announced)", "value": 500, "year": 2025}
+          ],
+          "pearsonAngle": "Public AI investment is dwarfed by private sector, which means AI in education is primarily being driven by commercial incentives — not public good. Pearson, as a commercial company with an education mission, occupies a unique position to advocate for evidence-based AI education investment that private markets alone won't fund.",
+          "pageRef": 353,
+          "tags": ["investment", "policy", "government", "market"]
+        },
+        {
+          "id": "pol-005",
+          "headline": "East Asia leads data localization — 77 measures vs North America's 3",
+          "stat": "East Asia/Pacific: 77 data localization measures; Sub-Saharan Africa: 71; North America: 3",
+          "detail": "Regions are taking different approaches to data sovereignty. Through 2024, East Asia and the Pacific had adopted 77 data localization measures, followed by sub-Saharan Africa with 71 and Europe and Central Asia with 66. North America, by contrast, recorded only 3, reflecting a different approach to cross-border data flows.",
+          "dataSource": "World Bank / Stanford AI Index",
+          "yearRange": "2024",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "East Asia & Pacific", "value": 77, "year": 2024},
+            {"label": "Sub-Saharan Africa", "value": 71, "year": 2024},
+            {"label": "Europe & Central Asia", "value": 66, "year": 2024},
+            {"label": "Latin America", "value": 28, "year": 2024},
+            {"label": "North America", "value": 3, "year": 2024}
+          ],
+          "pearsonAngle": "77 data localization measures in East Asia directly affects every Pearson AI product that processes student data across borders. Pearson's cloud AI infrastructure must be architecturally capable of data residency compliance in each region — this is not a future requirement, it is a current legal constraint.",
+          "pageRef": 335,
+          "tags": ["data-governance", "compliance", "international", "privacy"]
+        }
+      ]
+    },
+    {
+      "id": "public-opinion",
+      "number": 9,
+      "title": "Public Opinion",
+      "pageRange": [360, 384],
+      "summary": "Global AI optimism is rising (55% to 59% net positive), but anxiety is rising too (52% nervous). AI experts and the public are 50 points apart on jobs impact. The US has the lowest government AI trust of any surveyed country at 31%. Southeast Asian countries are the most optimistic; India saw the sharpest rise in nervousness.",
+      "findings": [
+        {
+          "id": "op-001",
+          "headline": "AI optimism rising to 59% — but anxiety is also rising to 52%",
+          "stat": "59% say AI offers more benefits than drawbacks (up from 55% in 2024); 52% say AI makes them nervous",
+          "detail": "Globally, the share of respondents who say AI products and services offer more benefits than drawbacks rose from 55% in 2024 to 59% in 2025, even as the share saying these products make them nervous increased to 52%. Optimism and anxiety are rising simultaneously.",
+          "dataSource": "Ipsos/Stanford AI Index Global Survey",
+          "yearRange": "2024-2025",
+          "chartType": "line",
+          "chartData": [
+            {"label": "Net positive 2023", "value": 52, "year": 2023},
+            {"label": "Net positive 2024", "value": 55, "year": 2024},
+            {"label": "Net positive 2025", "value": 59, "year": 2025},
+            {"label": "Nervous 2024", "value": 45, "year": 2024},
+            {"label": "Nervous 2025", "value": 52, "year": 2025}
+          ],
+          "pearsonAngle": "Learners and educators exist in this dual state: excited about AI's possibilities AND anxious about its implications. Pearson's AI products must acknowledge and address both states — not just optimize for excitement. Products that help people feel confident and in control of AI (rather than subject to it) will win.",
+          "pageRef": 362,
+          "tags": ["sentiment", "public-opinion", "anxiety", "adoption"]
+        },
+        {
+          "id": "op-002",
+          "headline": "Southeast Asia most AI-optimistic — 80%+ in Malaysia, Thailand, Indonesia, Singapore expect major life change",
+          "stat": "80%+ in Malaysia, Thailand, Indonesia, Singapore say AI will profoundly change lives in next 3-5 years; Malaysia posted largest increase from 2024",
+          "detail": "Southeast Asian countries remain among the world's most optimistic about AI. In Malaysia, Thailand, Indonesia, and Singapore, more than 80% of respondents say AI will profoundly change their lives in the next 3-5 years, with Malaysia posting the largest increase from 2024. India saw the sharpest rise in AI nervousness (+14 percentage points).",
+          "dataSource": "Ipsos/Stanford AI Index Global Survey",
+          "yearRange": "2024-2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Malaysia", "value": 88, "year": 2025},
+            {"label": "Thailand", "value": 85, "year": 2025},
+            {"label": "Indonesia", "value": 83, "year": 2025},
+            {"label": "Singapore", "value": 81, "year": 2025},
+            {"label": "India", "value": 74, "year": 2025},
+            {"label": "United States", "value": 45, "year": 2025}
+          ],
+          "pearsonAngle": "Pearson's most AI-ready markets are in Southeast Asia — exactly where AI optimism is highest and adoption is fastest. Pearson's product strategy for Asia should move ahead of its US/Europe strategy, not behind it. AI-native products in APAC represent a growth opportunity that is culturally ready and commercially underserved.",
+          "pageRef": 363,
+          "tags": ["sentiment", "international", "APAC", "market"]
+        },
+        {
+          "id": "op-003",
+          "headline": "50-point gap: experts say AI will help jobs (73%) — public disagrees (23%)",
+          "stat": "73% of AI experts expect positive job impact vs 23% of general public — 50-point gap",
+          "detail": "AI experts and the US public have very different perspectives on AI's future. On how people do their jobs, 73% of experts expect a positive impact, compared to just 23% of the public — a 50-point gap. Similar divides appear for the economy (69% vs. 21%) and medical care (84% vs. 44%). The expert/public divide is consistent across domains.",
+          "dataSource": "AI Impacts Expert Survey / Ipsos / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Expert: Jobs impact positive", "value": 73, "year": 2025},
+            {"label": "Public: Jobs impact positive", "value": 23, "year": 2025},
+            {"label": "Expert: Economy positive", "value": 69, "year": 2025},
+            {"label": "Public: Economy positive", "value": 21, "year": 2025},
+            {"label": "Expert: Healthcare positive", "value": 84, "year": 2025},
+            {"label": "Public: Healthcare positive", "value": 44, "year": 2025}
+          ],
+          "pearsonAngle": "This 50-point perception gap is a Pearson product brief in itself. AI literacy education that bridges this gap — helping the public understand what AI actually does and doesn't do in the workplace — is a massive unmet need. Pearson is positioned to create the trusted, evidence-based AI literacy content this market demands.",
+          "pageRef": 370,
+          "tags": ["AI-literacy", "public-opinion", "workforce", "professional-learning"]
+        },
+        {
+          "id": "op-004",
+          "headline": "64% of Americans expect AI to lead to fewer jobs in 20 years — experts less pessimistic at 39%",
+          "stat": "64% of US public expects fewer jobs from AI in 20 years; experts: 39% fewer jobs, but 18% expect AI to assist 18% of US work hours by 2030",
+          "detail": "Nearly two-thirds of Americans (64%) expect AI to lead to fewer jobs over the next 20 years, while only 5% expect more. Experts were less pessimistic (39% fewer, 19% more) but forecast far faster adoption, expecting generative AI to assist 18% of US work hours by 2030 versus the public's estimate of 10%.",
+          "dataSource": "Gallup / AI Impacts Expert Survey / Stanford AI Index",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Public: Fewer jobs", "value": 64, "year": 2025},
+            {"label": "Public: More jobs", "value": 5, "year": 2025},
+            {"label": "Expert: Fewer jobs", "value": 39, "year": 2025},
+            {"label": "Expert: More jobs", "value": 19, "year": 2025}
+          ],
+          "pearsonAngle": "64% of Americans are worried about AI taking their jobs. This anxiety is driving demand for reskilling and upskilling. Pearson's professional learning products are entering a market with unprecedented demand signal — fear of AI displacement is the strongest possible motivator for workforce learning.",
+          "pageRef": 372,
+          "tags": ["workforce", "reskilling", "professional-learning", "sentiment"]
+        },
+        {
+          "id": "op-005",
+          "headline": "US has lowest government AI trust of all surveyed countries — 31% vs global average 54%",
+          "stat": "US trust in own government to regulate AI: 31%; global average: 54%; Singapore leads at 81%",
+          "detail": "The United States reported the lowest trust in its own government to regulate AI responsibly of any country surveyed, at 31%. The global average was 54%, with Southeast Asian countries leading (Singapore 81%, Indonesia 76%). Globally, the EU is trusted more than the US or China to regulate AI effectively.",
+          "dataSource": "Ipsos/Stanford AI Index Global Survey",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "Singapore", "value": 81, "year": 2025},
+            {"label": "Indonesia", "value": 76, "year": 2025},
+            {"label": "Global Average", "value": 54, "year": 2025},
+            {"label": "EU", "value": 52, "year": 2025},
+            {"label": "China", "value": 45, "year": 2025},
+            {"label": "United States", "value": 31, "year": 2025}
+          ],
+          "pearsonAngle": "Low US trust in AI regulation creates a market opportunity for trusted third parties to fill the governance gap. Pearson, as an established educational institution, can position itself as a trusted curator and validator of AI in education — providing the guardrails and standards that neither governments nor tech companies are adequately providing.",
+          "pageRef": 380,
+          "tags": ["trust", "governance", "regulation", "US-market"]
+        },
+        {
+          "id": "op-006",
+          "headline": "58% of employees globally use AI at work regularly — emerging economies lead with 80%+",
+          "stat": "58% global workplace AI usage; India, China, Nigeria, UAE, Saudi Arabia all exceed 80%",
+          "detail": "Workplace AI usage is higher in several emerging economies than in many advanced ones. In 2025, 58% of employees globally reported using AI at work on a semiregular or regular basis, but in India, China, Nigeria, the United Arab Emirates, and Saudi Arabia, the share exceeded 80%.",
+          "dataSource": "Ipsos/Stanford AI Index Global Survey",
+          "yearRange": "2025",
+          "chartType": "bar",
+          "chartData": [
+            {"label": "India", "value": 83, "year": 2025},
+            {"label": "UAE", "value": 82, "year": 2025},
+            {"label": "China", "value": 81, "year": 2025},
+            {"label": "Nigeria", "value": 80, "year": 2025},
+            {"label": "Global Average", "value": 58, "year": 2025},
+            {"label": "United States", "value": 38, "year": 2025},
+            {"label": "Germany", "value": 32, "year": 2025}
+          ],
+          "pearsonAngle": "Pearson's fastest-growing professional learning markets — India, UAE, Nigeria — are also the highest workplace AI adoption markets. The workforce in these markets is already using AI but lacks structured AI upskilling. Pearson's professional learning products in these markets should lead with AI augmentation curriculum, not foundational skills.",
+          "pageRef": 367,
+          "tags": ["workplace", "professional-learning", "global", "adoption", "emerging-markets"]
+        },
+        {
+          "id": "op-007",
+          "headline": "AI companionship going mainstream — 52% globally show some excitement; experts forecast 30% daily use by 2040",
+          "stat": "52% worldwide show some excitement about AI companions; experts forecast 10% daily US use by 2027, 30% by 2040",
+          "detail": "AI companionship is still niche, and global views vary widely. More than half of respondents worldwide (52%) reported some excitement about using AI for companionship, compared with just 42% in the United States. Experts forecast that 10% of US adults will use an AI companion daily by 2027, rising to 30% by 2040.",
+          "dataSource": "Ipsos/Stanford AI Index Global Survey / AI Impacts Expert Survey",
+          "yearRange": "2025-2040",
+          "chartType": "line",
+          "chartData": [
+            {"label": "Daily AI companion use 2025", "value": 3, "year": 2025},
+            {"label": "Daily AI companion use 2027 (forecast)", "value": 10, "year": 2027},
+            {"label": "Daily AI companion use 2040 (forecast)", "value": 30, "year": 2040}
+          ],
+          "pearsonAngle": "AI companions as learning tools is a near-term product category. If 30% of US adults will use AI companions daily by 2040, the intersection of companionship AI and learning — personalized AI tutors, study partners, mentors — represents one of the most significant product design opportunities in Pearson's history.",
+          "pageRef": 378,
+          "tags": ["AI-companions", "personalization", "learning", "future"]
+        }
+      ]
+    }
+  ]
+}
