@@ -6,15 +6,19 @@ interface PearsonAngleProps {
 export default function PearsonAngle({ text, compact = false }: PearsonAngleProps) {
   return (
     <div
-      className={`
-        border-l-4 border-teal-600 bg-teal-950/40 rounded-r-lg
-        ${compact ? 'px-4 py-3' : 'px-5 py-4'}
-      `}
+      className={`rounded-r-lg ${compact ? 'px-4 py-3' : 'px-5 py-4'}`}
+      style={{
+        borderLeft: '3px solid var(--teal)',
+        background: 'rgba(45,212,191,0.06)',
+      }}
     >
-      <p className="text-teal-300 text-xs font-semibold uppercase tracking-widest mb-1">
+      <p
+        className="text-xs font-bold uppercase tracking-widest mb-1"
+        style={{ color: 'var(--teal)' }}
+      >
         Pearson Angle
       </p>
-      <p className={`text-teal-100 leading-relaxed ${compact ? 'text-sm' : 'text-sm'}`}>
+      <p className="text-sm leading-relaxed" style={{ color: 'rgba(45,212,191,0.85)' }}>
         {text}
       </p>
     </div>

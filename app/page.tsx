@@ -1,12 +1,10 @@
-import { getScrollyFindings, getChapters } from '@/lib/data';
+import { getTopTakeaways, getChapters, extractStatNumber } from '@/lib/data';
 import HeroSection from '@/components/HeroSection';
-import ScrollytellingSection from '@/components/ScrollytellingSection';
 import ChapterCard from '@/components/ChapterCard';
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
 
 export default function HomePage() {
-  const scrollyFindings = getScrollyFindings();
+  const takeaways = getTopTakeaways();
   const chapters = getChapters();
 
   return (
@@ -14,62 +12,179 @@ export default function HomePage() {
       {/* Hero */}
       <HeroSection />
 
-      {/* Scrollytelling */}
-      <ScrollytellingSection findings={scrollyFindings} />
+      {/* Top Takeaways */}
+      <section
+        id="takeaways"
+        className="py-24 px-6"
+        style={{ background: 'var(--bg)' }}
+      >
+        <div className="max-w-7xl mx-auto">
+          {/* Section header */}
+          <div className="mb-12">
+            <p
+              className="text-xs font-bold uppercase tracking-widest mb-3"
+              style={{ color: 'var(--teal)' }}
+            >
+              Top Takeaways
+            </p>
+            <h2
+              className="font-black leading-tight"
+              style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', color: 'var(--text)' }}
+            >
+              12 things that matter most
+            </h2>
+            <p className="mt-3 text-lg max-w-2xl" style={{ color: 'var(--text-muted)' }}>
+              From 425 pages of Stanford research, filtered for Pearson relevance.
+            </p>
+          </div>
 
-      {/* Chapter preview section */}
-      <section className="bg-slate-50 py-20 border-t border-slate-200">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="flex items-end justify-between mb-10">
+          {/* Takeaway cards — 3 col grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {takeaways.map((t, i) => {
+              const statNum = extractStatNumber(t.stat);
+              return (
+                <div
+                  key={t.id}
+                  className="rounded-xl p-6 flex flex-col gap-4 transition-all duration-200"
+                  style={{
+                    background: 'var(--bg-card)',
+                    border: '1px solid var(--border)',
+                  }}
+                >
+                  {/* Index */}
+                  <span className="text-xs font-bold" style={{ color: 'var(--text-dim)' }}>
+                    {String(i + 1).padStart(2, '0')}
+                  </span>
+
+                  {/* Big stat */}
+                  {statNum && (
+                    <div
+                      className="font-black leading-none tabular-nums"
+                      style={{
+                        fontSize: 'clamp(2rem, 5vw, 3rem)',
+                        color: 'var(--teal)',
+                        letterSpacing: '-0.02em',
+                      }}
+                    >
+                      {statNum}
+                    </div>
+                  )}
+
+                  {/* Headline */}
+                  <h3
+                    className="font-bold text-base leading-snug"
+                    style={{ color: 'var(--text)' }}
+                  >
+                    {t.headline}
+                  </h3>
+
+                  {/* Stat detail */}
+                  <p className="text-sm leading-relaxed" style={{ color: 'var(--text-muted)' }}>
+                    {t.stat}
+                  </p>
+
+                  {/* Pearson angle */}
+                  <div
+                    className="mt-auto pt-4 pl-3"
+                    style={{
+                      borderTop: '1px solid var(--border)',
+                      borderLeft: '2px solid var(--teal)',
+                    }}
+                  >
+                    <p
+                      className="text-xs font-bold uppercase tracking-widest mb-1"
+                      style={{ color: 'var(--teal)' }}
+                    >
+                      Pearson
+                    </p>
+                    <p className="text-xs leading-relaxed" style={{ color: 'rgba(45,212,191,0.75)' }}>
+                      {t.pearsonAngle}
+                    </p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* Chapter Grid */}
+      <section
+        className="py-24 px-6"
+        style={{ borderTop: '1px solid var(--border)', background: 'rgba(255,255,255,0.01)' }}
+      >
+        <div className="max-w-7xl mx-auto">
+          <div className="flex items-end justify-between mb-12">
             <div>
-              <p className="text-teal-600 text-sm font-semibold uppercase tracking-widest mb-2">
-                All 9 chapters
+              <p
+                className="text-xs font-bold uppercase tracking-widest mb-3"
+                style={{ color: 'var(--teal)' }}
+              >
+                All 9 Chapters
               </p>
-              <h2 className="text-3xl font-black text-slate-900">Explore the full report</h2>
+              <h2
+                className="font-black"
+                style={{ fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', color: 'var(--text)' }}
+              >
+                Explore the full report
+              </h2>
             </div>
             <Link
               href="/explore"
-              className="hidden sm:inline-flex items-center gap-2 text-teal-600 font-semibold hover:text-teal-700 transition-colors text-sm"
+              className="hidden sm:inline-flex items-center gap-1 text-sm font-semibold transition-opacity hover:opacity-70"
+              style={{ color: 'var(--teal)' }}
             >
-              View all <ArrowRight className="w-4 h-4" />
+              View all →
             </Link>
           </div>
 
-          {/* Chapter grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {chapters.map((chapter, i) => (
-              <ChapterCard key={chapter.slug} chapter={chapter} index={i} />
+              <ChapterCard key={chapter.id} chapter={chapter} index={i} />
             ))}
           </div>
 
           <div className="mt-8 text-center sm:hidden">
             <Link
               href="/explore"
-              className="inline-flex items-center gap-2 text-teal-600 font-semibold hover:text-teal-700 transition-colors"
+              className="inline-flex items-center gap-1 text-sm font-semibold"
+              style={{ color: 'var(--teal)' }}
             >
-              View all chapters <ArrowRight className="w-4 h-4" />
+              View all chapters →
             </Link>
           </div>
         </div>
       </section>
 
-      {/* CTA Banner */}
-      <section className="bg-teal-700 py-16">
-        <div className="max-w-4xl mx-auto px-6 text-center">
-          <h2 className="text-3xl font-black text-white mb-4">
+      {/* CTA strip */}
+      <section
+        className="py-20 px-6"
+        style={{
+          background: 'linear-gradient(135deg, rgba(45,212,191,0.08) 0%, rgba(45,212,191,0.03) 100%)',
+          borderTop: '1px solid rgba(45,212,191,0.15)',
+        }}
+      >
+        <div className="max-w-4xl mx-auto text-center">
+          <h2
+            className="font-black mb-4"
+            style={{ fontSize: 'clamp(1.8rem, 4vw, 2.5rem)', color: 'var(--text)' }}
+          >
             425 pages of data.
             <br />
-            10 minutes to what matters.
+            <span style={{ color: 'var(--teal)' }}>10 minutes to what matters.</span>
           </h2>
-          <p className="text-teal-100 text-lg mb-8 max-w-xl mx-auto leading-relaxed">
-            Explore every chapter, filter by Pearson relevance, and drill into the findings that
-            will shape your next product decision.
+          <p className="text-lg mb-8 max-w-xl mx-auto" style={{ color: 'var(--text-muted)' }}>
+            Drill into every chapter, every finding, every Pearson implication.
           </p>
           <Link
             href="/explore"
-            className="inline-flex items-center gap-2 bg-white text-teal-800 font-bold px-8 py-4 rounded-xl hover:bg-teal-50 transition-colors text-base"
+            className="inline-flex items-center gap-2 font-bold px-8 py-4 rounded-xl text-base transition-opacity hover:opacity-85"
+            style={{
+              background: 'var(--teal)',
+              color: '#0a0a0f',
+            }}
           >
-            Explore all findings <ArrowRight className="w-5 h-5" />
+            Explore all findings →
           </Link>
         </div>
       </section>

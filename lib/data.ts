@@ -1,125 +1,94 @@
 export interface ChartDataPoint {
-  name: string;
+  label: string;
   value: number;
+  year?: number;
 }
 
 export interface Finding {
   id: string;
   headline: string;
-  stat: string;
-  statLabel: string;
+  stat: string;        // full string from JSON
   detail: string;
-  pearsonAngle: string;
+  dataSource?: string;
+  yearRange?: string;
   chartType: 'bar' | 'line' | 'number';
   chartData: ChartDataPoint[];
-  relevance: 'high' | 'medium' | 'low';
-  featured: boolean;
+  pearsonAngle: string;
+  pageRef?: number;
+  tags?: string[];
 }
 
 export interface Chapter {
-  id: number;
-  slug: string;
+  id: string;          // STRING (e.g. "research-development")
+  number: number;
   title: string;
-  icon: string;
+  pageRange: [number, number];
   summary: string;
-  keyFinding: string;
-  findingCount: number;
   findings: Finding[];
 }
 
+export interface TopTakeaway {
+  id: string;
+  headline: string;
+  stat: string;
+  detail: string;
+  pearsonAngle: string;
+}
+
 export interface DataFile {
-  meta: {
-    title: string;
-    year: number;
-    totalPages: number;
-    publishedBy: string;
-  };
+  reportYear: number;
+  source: string;
+  sourceUrl: string;
+  extractedAt: string;
+  topTakeaways: TopTakeaway[];
   chapters: Chapter[];
 }
 
-// Placeholder data used as fallback
-const placeholderData: DataFile = {
-  meta: {
-    title: 'Stanford AI Index 2026',
-    year: 2026,
-    totalPages: 425,
-    publishedBy: 'Stanford HAI',
-  },
-  chapters: [],
-};
+/**
+ * Extract the first meaningful number/stat from the stat string.
+ * Priority: percentage → dollar amount → multiplier → plain number
+ */
+export function extractStatNumber(stat: string): string {
+  const pct = stat.match(/\d+\.?\d*%/);
+  if (pct) return pct[0];
+  const dollar = stat.match(/\$[\d.]+[BMT]?/);
+  if (dollar) return dollar[0];
+  const mult = stat.match(/\d+\.?\d*[xX]/);
+  if (mult) return mult[0];
+  const num = stat.match(/\b\d[\d,]*\b/);
+  if (num) return num[0];
+  return '';
+}
 
-// Load data — tries findings.json first, falls back to placeholder
+// Cache to avoid repeated requires
 let cachedData: DataFile | null = null;
 
 export function getData(): DataFile {
   if (cachedData) return cachedData;
-
-  try {
-    // Dynamic require for JSON data file
-    // eslint-disable-next-line @typescript-eslint/no-require-imports
-    const raw = require('../data/findings.json') as DataFile;
-    cachedData = raw;
-    return raw;
-  } catch {
-    console.warn('[data] findings.json not found, using placeholder data');
-    cachedData = placeholderData;
-    return placeholderData;
-  }
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const raw = require('../data/findings.json') as DataFile;
+  cachedData = raw;
+  return raw;
 }
 
 export function getChapters(): Chapter[] {
-  return getData().chapters.map((c) => ({ ...c, slug: c.slug ?? c.id }));
+  return getData().chapters;
 }
 
-export function getChapter(slug: string): Chapter | undefined {
-  return getData().chapters
-    .map((c) => ({ ...c, slug: c.slug ?? c.id }))
-    .find((c) => c.slug === slug);
+export function getChapter(id: string): Chapter | undefined {
+  return getData().chapters.find((c) => c.id === id);
 }
 
-export function getFeaturedFindings(): Array<Finding & { chapterTitle: string; chapterSlug: string }> {
-  const data = getData();
-  const featured: Array<Finding & { chapterTitle: string; chapterSlug: string }> = [];
+export function getTopTakeaways(): TopTakeaway[] {
+  return getData().topTakeaways;
+}
 
-  for (const chapter of data.chapters) {
+export function getAllFindings(): Array<Finding & { chapterId: string; chapterTitle: string }> {
+  const all: Array<Finding & { chapterId: string; chapterTitle: string }> = [];
+  for (const chapter of getData().chapters) {
     for (const finding of chapter.findings) {
-      if (finding.featured) {
-        featured.push({
-          ...finding,
-          chapterTitle: chapter.title,
-          chapterSlug: chapter.slug ?? chapter.id,
-        });
-      }
+      all.push({ ...finding, chapterId: chapter.id, chapterTitle: chapter.title });
     }
   }
-
-  return featured;
-}
-
-export function getAllFindings(): Array<Finding & { chapterTitle: string; chapterSlug: string }> {
-  const data = getData();
-  const all: Array<Finding & { chapterTitle: string; chapterSlug: string }> = [];
-
-  for (const chapter of data.chapters) {
-    for (const finding of chapter.findings) {
-      all.push({
-        ...finding,
-        chapterTitle: chapter.title,
-        chapterSlug: chapter.slug ?? chapter.id,
-      });
-    }
-  }
-
   return all;
-}
-
-// Top 10 findings for the scrollytelling section
-export function getScrollyFindings() {
-  // Priority: featured first, then high relevance, limited to 10
-  const all = getAllFindings();
-  const featured = all.filter((f) => f.featured);
-  const highRelevance = all.filter((f) => !f.featured && f.relevance === 'high');
-  const rest = all.filter((f) => f.relevance !== 'high' && !f.featured);
-
-  return [...featured, ...highRelevance, ...rest].slice(0, 10);
 }

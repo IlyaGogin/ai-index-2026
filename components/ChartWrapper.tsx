@@ -20,38 +20,62 @@ interface ChartWrapperProps {
   color?: string;
 }
 
-const DEFAULT_COLOR = '#0d9488'; // teal-600
+const TEAL = '#2dd4bf';
+
+const tooltipStyle = {
+  contentStyle: {
+    backgroundColor: '#13131a',
+    border: '1px solid rgba(255,255,255,0.1)',
+    borderRadius: '8px',
+    fontSize: 12,
+    color: '#f8fafc',
+    boxShadow: '0 8px 32px rgba(0,0,0,0.4)',
+  },
+  labelStyle: { color: '#94a3b8', marginBottom: 4 },
+  itemStyle: { color: '#2dd4bf' },
+  cursor: { fill: 'rgba(45,212,191,0.06)' },
+};
+
+const tickStyle = { fontSize: 11, fill: '#64748b' };
+const gridStyle = { stroke: 'rgba(255,255,255,0.05)', strokeDasharray: '3 3' };
 
 export default function ChartWrapper({
   type,
   data,
-  height = 220,
-  color = DEFAULT_COLOR,
+  height = 200,
+  color = TEAL,
 }: ChartWrapperProps) {
-  if (type === 'number' || !data || data.length === 0) {
-    return null;
-  }
-
-  const tickStyle = { fontSize: 11, fill: '#94a3b8' }; // slate-400
+  if (type === 'number' || !data || data.length === 0) return null;
 
   if (type === 'bar') {
     return (
       <ResponsiveContainer width="100%" height={height}>
-        <BarChart data={data} margin={{ top: 4, right: 4, bottom: 4, left: -16 }}>
-          <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-          <XAxis dataKey="name" tick={tickStyle} axisLine={false} tickLine={false} />
-          <YAxis tick={tickStyle} axisLine={false} tickLine={false} />
-          <Tooltip
-            contentStyle={{
-              backgroundColor: '#0f172a',
-              border: '1px solid #1e293b',
-              borderRadius: '8px',
-              fontSize: 12,
-              color: '#f1f5f9',
-            }}
-            cursor={{ fill: 'rgba(13, 148, 136, 0.08)' }}
+        <BarChart data={data} margin={{ top: 8, right: 8, bottom: 4, left: -12 }}>
+          <CartesianGrid {...gridStyle} vertical={false} />
+          <XAxis
+            dataKey="label"
+            tick={tickStyle}
+            axisLine={false}
+            tickLine={false}
           />
-          <Bar dataKey="value" fill={color} radius={[3, 3, 0, 0]} />
+          <YAxis
+            tick={tickStyle}
+            axisLine={false}
+            tickLine={false}
+            width={36}
+          />
+          <Tooltip
+            contentStyle={tooltipStyle.contentStyle}
+            labelStyle={tooltipStyle.labelStyle}
+            itemStyle={tooltipStyle.itemStyle}
+            cursor={tooltipStyle.cursor}
+          />
+          <Bar
+            dataKey="value"
+            fill={color}
+            radius={[4, 4, 0, 0]}
+            maxBarSize={56}
+          />
         </BarChart>
       </ResponsiveContainer>
     );
@@ -60,18 +84,24 @@ export default function ChartWrapper({
   if (type === 'line') {
     return (
       <ResponsiveContainer width="100%" height={height}>
-        <LineChart data={data} margin={{ top: 4, right: 4, bottom: 4, left: -16 }}>
-          <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-          <XAxis dataKey="name" tick={tickStyle} axisLine={false} tickLine={false} />
-          <YAxis tick={tickStyle} axisLine={false} tickLine={false} />
+        <LineChart data={data} margin={{ top: 8, right: 8, bottom: 4, left: -12 }}>
+          <CartesianGrid {...gridStyle} />
+          <XAxis
+            dataKey="label"
+            tick={tickStyle}
+            axisLine={false}
+            tickLine={false}
+          />
+          <YAxis
+            tick={tickStyle}
+            axisLine={false}
+            tickLine={false}
+            width={36}
+          />
           <Tooltip
-            contentStyle={{
-              backgroundColor: '#0f172a',
-              border: '1px solid #1e293b',
-              borderRadius: '8px',
-              fontSize: 12,
-              color: '#f1f5f9',
-            }}
+            contentStyle={tooltipStyle.contentStyle}
+            labelStyle={tooltipStyle.labelStyle}
+            itemStyle={tooltipStyle.itemStyle}
           />
           <Line
             type="monotone"
@@ -79,7 +109,7 @@ export default function ChartWrapper({
             stroke={color}
             strokeWidth={2.5}
             dot={{ r: 4, fill: color, strokeWidth: 0 }}
-            activeDot={{ r: 5, fill: color }}
+            activeDot={{ r: 5, fill: color, strokeWidth: 0 }}
           />
         </LineChart>
       </ResponsiveContainer>
